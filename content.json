@@ -1,0 +1,71 @@
+{
+  "event": {
+    "name": "STOC General Meeting",
+    "year": 2027,
+    "city": "Brisbane",
+    "country": "Australia",
+    "dates": null,
+    "venue": null,
+    "contactEmail": null,
+    "status": "preview"
+  },
+  "programme": {
+    "day1": [
+      {
+        "period": "Time TBA",
+        "type": "SESSION 01 · TO BE ANNOUNCED",
+        "title": "Session details to be announced",
+        "description": "The session title, format, timing and speakers will be added when the 2027 agenda is confirmed."
+      },
+      {
+        "period": "Time TBA",
+        "type": "SESSION 02 · TO BE ANNOUNCED",
+        "title": "Session details to be announced",
+        "description": "The session title, format, timing and speakers will be added when the 2027 agenda is confirmed."
+      },
+      {
+        "period": "Time TBA",
+        "type": "SESSION 03 · TO BE ANNOUNCED",
+        "title": "Session details to be announced",
+        "description": "The session title, format, timing and speakers will be added when the 2027 agenda is confirmed."
+      },
+      {
+        "period": "Time TBA",
+        "type": "SESSION 04 · TO BE ANNOUNCED",
+        "title": "Session details to be announced",
+        "description": "The session title, format, timing and speakers will be added when the 2027 agenda is confirmed."
+      }
+    ],
+    "day2": [
+      {
+        "period": "Time TBA",
+        "type": "SESSION 01 · TO BE ANNOUNCED",
+        "title": "Session details to be announced",
+        "description": "The session title, format, timing and speakers will be added when the 2027 agenda is confirmed."
+      },
+      {
+        "period": "Time TBA",
+        "type": "SESSION 02 · TO BE ANNOUNCED",
+        "title": "Session details to be announced",
+        "description": "The session title, format, timing and speakers will be added when the 2027 agenda is confirmed."
+      },
+      {
+        "period": "Time TBA",
+        "type": "SESSION 03 · TO BE ANNOUNCED",
+        "title": "Session details to be announced",
+        "description": "The session title, format, timing and speakers will be added when the 2027 agenda is confirmed."
+      },
+      {
+        "period": "Time TBA",
+        "type": "SESSION 04 · TO BE ANNOUNCED",
+        "title": "Session details to be announced",
+        "description": "The session title, format, timing and speakers will be added when the 2027 agenda is confirmed."
+      }
+    ]
+  },
+  "registration": {
+    "status": "coming_soon",
+    "externalUrl": null,
+    "apiEndpoint": null
+  }
+}

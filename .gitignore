@@ -1,0 +1,11 @@
+dist/
+node_modules/
+.DS_Store
+qa/
+# Retired reference assets are kept locally, outside the shared review source.
+assets/andreas-keller.png
+assets/florent-ginhoux.png
+assets/jovan-tanevski.png
+assets/mathias-uhlen.png
+assets/meeting-2026.jpg
+assets/fonts-source.css
