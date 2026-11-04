@@ -4,8 +4,17 @@
     "year": 2027,
     "city": "Brisbane",
     "country": "Australia",
-    "dates": null,
-    "venue": null,
+    "dates": {
+      "start": "2027-07-19",
+      "end": "2027-07-21",
+      "label": "19–21 July 2027",
+      "times": null
+    },
+    "venue": {
+      "name": "Brisbane Convention and Exhibition Centre",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Brisbane+Convention+and+Exhibition+Centre"
+    },
+    "accommodation": null,
     "contactEmail": null,
     "status": "preview"
   },
@@ -13,56 +22,114 @@
     "day1": [
       {
         "period": "Time TBA",
-        "type": "SESSION 01 · TO BE ANNOUNCED",
-        "title": "Session details to be announced",
-        "description": "The session title, format, timing and speakers will be added when the 2027 agenda is confirmed."
+        "type": "SESSION 01",
+        "title": "STOC Cancer",
+        "description": "Session time, chairs and speakers to be announced."
       },
       {
         "period": "Time TBA",
-        "type": "SESSION 02 · TO BE ANNOUNCED",
-        "title": "Session details to be announced",
-        "description": "The session title, format, timing and speakers will be added when the 2027 agenda is confirmed."
+        "type": "SESSION 02",
+        "title": "STOC Plant",
+        "description": "Session time, chairs and speakers to be announced."
       },
       {
         "period": "Time TBA",
-        "type": "SESSION 03 · TO BE ANNOUNCED",
-        "title": "Session details to be announced",
-        "description": "The session title, format, timing and speakers will be added when the 2027 agenda is confirmed."
+        "type": "SESSION 03",
+        "title": "STOC Neuro",
+        "description": "Session time, chairs and speakers to be announced."
       },
       {
+        "kind": "social",
         "period": "Time TBA",
-        "type": "SESSION 04 · TO BE ANNOUNCED",
-        "title": "Session details to be announced",
-        "description": "The session title, format, timing and speakers will be added when the 2027 agenda is confirmed."
+        "type": "AFTER THE SESSIONS",
+        "title": "Networking Event",
+        "tag": "Social",
+        "description": "Day 1 closes with a networking event. Location and timing to be announced."
       }
     ],
     "day2": [
       {
         "period": "Time TBA",
-        "type": "SESSION 01 · TO BE ANNOUNCED",
-        "title": "Session details to be announced",
-        "description": "The session title, format, timing and speakers will be added when the 2027 agenda is confirmed."
+        "type": "SESSION 04",
+        "title": "STOC Infection",
+        "description": "Session time, chairs and speakers to be announced."
       },
       {
         "period": "Time TBA",
-        "type": "SESSION 02 · TO BE ANNOUNCED",
-        "title": "Session details to be announced",
-        "description": "The session title, format, timing and speakers will be added when the 2027 agenda is confirmed."
+        "type": "SESSION 05",
+        "title": "Human Genome Project 2",
+        "description": "Session time, chairs and speakers to be announced."
       },
       {
         "period": "Time TBA",
-        "type": "SESSION 03 · TO BE ANNOUNCED",
-        "title": "Session details to be announced",
-        "description": "The session title, format, timing and speakers will be added when the 2027 agenda is confirmed."
+        "type": "SESSION 06",
+        "title": "Standards & Analysis",
+        "description": "Session time, chairs and speakers to be announced."
       },
       {
+        "kind": "social",
         "period": "Time TBA",
-        "type": "SESSION 04 · TO BE ANNOUNCED",
-        "title": "Session details to be announced",
-        "description": "The session title, format, timing and speakers will be added when the 2027 agenda is confirmed."
+        "type": "CLOSING",
+        "title": "Closing Session & Gala Dinner",
+        "tag": "Social",
+        "description": "The meeting closes with a final session followed by the gala dinner. Location and timing to be announced."
+      }
+    ],
+    "day3": [
+      {
+        "kind": "workshop",
+        "period": "Time TBA",
+        "type": "WORKSHOPS",
+        "title": "Workshops",
+        "tag": "Closed door",
+        "description": "Closed-door workshops. Topics, timing and participation details to be announced."
       }
     ]
   },
+  "committee": [
+    {
+      "name": "A/Prof Quan Nguyen",
+      "role": "NHMRC Investigator, Group Head (GML) and Director of NCSTAR",
+      "organisation": "QIMR Berghofer",
+      "photo": null
+    },
+    {
+      "name": "Dr Lipin Loo",
+      "role": "Group Leader, Charles Perkins Centre",
+      "organisation": "The University of Sydney",
+      "photo": null
+    },
+    {
+      "name": "Dr Raymond Yip",
+      "role": "Senior Research Officer",
+      "organisation": "WEHI",
+      "photo": null
+    },
+    {
+      "name": "Dr Prakrithi Pavithra",
+      "role": "Spatial Bioinformatician",
+      "organisation": "QIMR Berghofer",
+      "photo": null
+    },
+    {
+      "name": "Dr Bicheng Yang",
+      "role": "Director, MGI Australia and New Zealand",
+      "organisation": "MGI",
+      "photo": null
+    },
+    {
+      "name": "Dr Chaoyi Li",
+      "role": "Machine Learning Researcher, NCSTAR",
+      "organisation": "QIMR Berghofer",
+      "photo": null
+    },
+    {
+      "name": "Dr Naga Bandari",
+      "role": "Centre Manager, NCSTAR",
+      "organisation": "QIMR Berghofer",
+      "photo": null
+    }
+  ],
   "registration": {
     "status": "coming_soon",
     "externalUrl": null,

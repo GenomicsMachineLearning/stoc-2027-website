@@ -66,3 +66,45 @@
 @media(max-width:900px){.speaker-placeholder-photo{height:250px}}
 @media(max-width:600px){.speaker-placeholder-photo{height:200px}.speaker-placeholder-photo>strong{font-size:42px}.speaker-placeholder-photo>span{font-size:7px;top:12px;left:12px}.speaker-placeholder h3{font-size:15px;margin-top:14px}.speaker-placeholder p{font-size:10px}}
 @media(max-width:360px){.speaker-placeholder-photo{height:175px}.speaker-placeholder h3{font-size:13px}}
+/* 2027 details: dates, venue, three-day agenda, organising committee */
+.hero-location{color:inherit;align-items:center;transition:border-color .2s}
+.hero-location:hover{border-color:var(--lime)}
+.hero-location .hero-date{color:var(--lime)}
+.hero-location .hero-place{color:#e7eedf}
+.session-text h3{display:flex;align-items:center;flex-wrap:wrap;gap:6px 14px}
+.session-tag{font-family:var(--sans);font-size:8px;letter-spacing:1.2px;text-transform:uppercase;font-weight:600;line-height:1;padding:6px 8px 5px;background:var(--lime);color:var(--deep)}
+.session.is-workshop .session-tag{background:var(--green);color:var(--lime)}
+.session.is-social .session-type,.session.is-workshop .session-type{color:#43702e}
+
+.committee-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:44px 23px}
+.member{min-width:0}
+.member-portrait{position:relative;aspect-ratio:4/5;overflow:hidden;background:#e9ece3}
+.member-portrait img{width:100%;height:100%;object-position:center 22%}
+.member-portrait.is-monogram{background-color:var(--green);background-image:radial-gradient(circle,#ffffff1f 1.3px,transparent 1.6px);background-size:15px 15px;background-position:7px 7px}
+.member:nth-child(even) .member-portrait.is-monogram{background-color:#1d4a3b}
+.member-initials{position:absolute;left:20px;bottom:14px;font-family:var(--display);font-weight:800;font-size:clamp(48px,5vw,76px);letter-spacing:-3px;line-height:1;color:var(--lime);transition:transform .4s}
+.member:hover .member-initials{transform:translateY(-6px)}
+.member-index{position:absolute;right:15px;top:15px;font-size:8px;letter-spacing:1.2px;color:#e7eedfb3}
+.member-portrait:not(.is-monogram) .member-index{background:var(--cream);color:var(--green);padding:5px 7px;right:12px;top:12px}
+.member-info{padding-top:18px}
+.member-info h3{font-family:var(--display);font-size:18px;font-weight:700;letter-spacing:-.6px;line-height:1.35;margin-bottom:8px}
+.member-role{font-size:12px;line-height:1.6;color:var(--muted)}
+.member-org{display:inline-block;margin-top:13px;font-size:8px;letter-spacing:1.2px;font-weight:600;text-transform:uppercase;line-height:1.4;padding:6px 8px 5px;border:1px solid #b8c4a7;color:var(--green)}
+.committee-summary{background:var(--lime);color:var(--deep);padding:26px 24px;display:flex;flex-direction:column;min-width:0}
+.committee-summary-label{font-size:8px;letter-spacing:1.4px;font-weight:600}
+.committee-summary ul{list-style:none;margin:auto 0 0;padding:28px 0 0}
+.committee-summary li{font-family:var(--display);font-size:19px;letter-spacing:-.6px;line-height:1.3;padding:12px 0;border-top:1px solid #14403266}
+.venue-facts{margin:30px 0 32px;max-width:460px;border-top:1px solid #ffffff2b}
+.venue-facts>div{display:grid;grid-template-columns:100px 1fr;gap:16px;padding:15px 0;border-bottom:1px solid #ffffff2b}
+.venue-facts dt{font-size:9px;letter-spacing:1.4px;font-weight:600;text-transform:uppercase;color:#a6bb91;padding-top:4px}
+.venue-facts dd{margin:0;display:flex;flex-direction:column;align-items:flex-start;gap:4px}
+.venue-facts strong{font-size:15px;font-weight:500;line-height:1.45;color:var(--cream)}
+.venue-facts dd>span{font-size:12px;color:#c1d0bb}
+.venue-map{font-size:11px;font-weight:600;color:var(--lime);display:inline-flex;gap:8px;border-bottom:1px solid #dff49a66;padding:3px 0 2px;margin-top:2px}
+.venue-map:hover{border-color:var(--lime)}
+@media(max-width:1100px){.desktop-nav{gap:17px}.committee-grid{gap:36px 17px}.member-info h3{font-size:16px}.member-role{font-size:11px}.committee-summary li{font-size:16px}.committee-summary{padding:22px 18px}}
+@media(max-width:900px){.member-initials{left:14px;bottom:10px;letter-spacing:-2px}.venue-facts>div{grid-template-columns:86px 1fr}}
+@media(max-width:600px){.hero-location{gap:10px}.day-tab{width:auto;flex:1 1 0;min-width:0;padding:13px 11px}.day-tab>span:first-child{font-size:7px;letter-spacing:.8px}.day-tab strong{font-size:15px}.session-tag{font-size:7px;padding:5px 6px 4px}
+.committee-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 13px}.member-initials{font-size:44px;left:12px;bottom:8px}.member-index{right:10px;top:10px;font-size:7px}.member-info{padding-top:13px}.member-info h3{font-size:15px;letter-spacing:-.4px;margin-bottom:5px}.member-role{font-size:10.5px}.member-org{font-size:7px;margin-top:10px;padding:5px 6px 4px;letter-spacing:.9px}
+.committee-summary{padding:18px 15px}.committee-summary-label{font-size:7px;letter-spacing:1px}.committee-summary li{font-size:14px;padding:9px 0}
+.venue-facts{margin:24px 0 28px}.venue-facts>div{grid-template-columns:1fr;gap:6px;padding:13px 0}.venue-facts dt{padding-top:0;font-size:8px}}

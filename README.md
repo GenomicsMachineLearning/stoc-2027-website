@@ -5,8 +5,9 @@
 ## 当前事实与内容边界
 
 - 用户已确认：2027 年、Brisbane、保留绿色品牌并重做版式。
-- 待确认：日期、场地、官方主题、会议时长、讲者、委员会、赞助商、票价、报名平台及官方联系邮箱。
-- Agenda 使用 Day 01 / Day 02 和 Session 待公布占位；实际会议天数与日程尚未确认。
+- 2026-11-04 组织者确认：日期 19–21 July 2027；场地 Brisbane Convention and Exhibition Centre；初步议程（Day 1–2 共六个 session，Day 3 闭门 workshops）；组委会 7 位成员及简介。
+- 待确认：每日具体时间、推荐住宿、官方主题、讲者、组委会照片、赞助商、票价、报名平台及官方联系邮箱。
+- Agenda 为三天初步议程，时间显示 Time TBA。组委会照片未提供前，用姓名缩写方块代替；在 `content.json` 的 `committee[].photo` 填入图片路径（如 `assets/committee/quan-nguyen.jpg`）即可替换。
 - 讲者区仅显示 TBA 占位，不包含具体人物的姓名、照片或简介。
 - 2026 年原站仍是外部参考站，当前项目没有原站或旧域名的管理权限。
 - 本地 Demo 用于继续修改；另配置 Sites 在线评审版，供他人通过链接查看。没有购买独立域名或切换原会议网站。
@@ -21,12 +22,16 @@
 
 部署文件只包含当前页面实际使用的资源；旧人物照片和本地 QA 文件不进入部署包。
 
+## 更新 Claude artifact
+
+运行 `npm run build:artifact`，会生成 `dist-artifact/`（CSS、字体和脚本已内联，另有 `content.json` 和 `assets/brisbane.jpg`），用它发布到 artifact 同一个链接。
+
 ## 本地查看
 
 需要 Node.js，无第三方依赖，不需要 `npm install`。
 
 ```sh
-cd "/Users/joeyli/Documents/New project/stoc-2027-demo"
+cd "/Users/joeyli/Documents/STOC-2027-Website/stoc-2027-demo"
 npm run dev
 ```
 
@@ -55,7 +60,7 @@ npm run dev
 ## Agenda 和 Register
 
 - 桌面导航提供 Agenda 和 Register 入口；手机菜单也有对应入口。
-- Agenda 锚点：`#agenda`。目前为待公布占位，可在 `content.json` 的 `programme.day1` / `programme.day2` 填入确认后的日程。
+- Agenda 锚点：`#agenda`。日程在 `content.json` 的 `programme.day1` / `day2` / `day3`；`kind` 为 `social` 或 `workshop` 时显示标签（`tag`）。组委会锚点：`#committee`，场地锚点：`#venue`。
 - Register 锚点：`#register`。目前按钮禁用，明确显示报名尚未开放；不收集任何信息。
 
 报名配置位于 `content.json`：

@@ -15,13 +15,12 @@ function element(tag, className, text) {
 
 const modalCopy = {
   consortium: {title: 'A shared spatial perspective.', tag: 'ABOUT STOC', paragraphs: ['The SpatioTemporal Omics Consortium brings together researchers working across spatial biology, technologies and data analysis.', 'This 2027 website preview draws on the structure and subject areas of the 2026 General Meeting. Visit the consortium for its official activities and information.'], link: ['Visit the consortium', 'https://sto-consortium.org/']},
-  programme: {title: 'The agenda is taking shape.', tag: 'AGENDA TO BE ANNOUNCED', paragraphs: ['The day and session slots shown here are placeholders. The dates, meeting duration and scientific agenda have not yet been confirmed.', 'Session details, times, chairs, speakers and an agenda download will be added when available.']},
-  committee: {title: 'The people behind the meeting.', tag: '2027 COMMITTEE TO BE ANNOUNCED', paragraphs: ['The organising and scientific committees for STOC General Meeting 2027 will be announced here.', 'Names, affiliations and organising roles will be added once confirmed.']},
-  travel: {title: 'Brisbane is the beginning.', tag: 'HOST CITY CONFIRMED', paragraphs: ['STOC General Meeting 2027 is planned for Brisbane, Australia. The exact dates and meeting venue are still to be announced.', 'Venue directions, recommended accommodation, local transport and invitation-letter information will be published when arrangements are confirmed. Please wait for official meeting details before making event-specific bookings.'], link: ['View Brisbane on the map', 'https://www.google.com/maps/search/?api=1&query=Brisbane%2C+Australia']},
+  programme: {title: 'The agenda is taking shape.', tag: 'PRELIMINARY AGENDA', paragraphs: ['STOC General Meeting 2027 runs from 19 to 21 July 2027. Days 1 and 2 hold six scientific sessions, with a networking event on Day 1 and a closing session and gala dinner on Day 2. Day 3 is reserved for closed-door workshops.', 'Session times, chairs, speakers and an agenda download will be added when confirmed. The order of sessions may change.']},
+  travel: {title: 'Brisbane is the beginning.', tag: 'VENUE CONFIRMED', paragraphs: ['STOC General Meeting 2027 takes place from 19 to 21 July 2027 at the Brisbane Convention and Exhibition Centre in Brisbane, Australia.', 'Recommended accommodation, local transport and invitation-letter information will be published when arrangements are confirmed.'], link: ['View the venue on the map', 'https://www.google.com/maps/search/?api=1&query=Brisbane+Convention+and+Exhibition+Centre']},
   sponsorship: {title: 'Make space for discovery.', tag: 'PARTNERSHIPS FOR 2027', paragraphs: ['The 2027 sponsorship prospectus, partnership packages and enquiry contact will be added when approved by the organisers.', 'No sponsorship commitments or payments are accepted through this preview. No companies are presented as confirmed 2027 sponsors.']},
   contact: {title: 'Stay connected.', tag: 'CONTACT DETAILS TO FOLLOW', paragraphs: ['The official 2027 meeting contact will be added once confirmed by the organisers.', 'For information about STOC itself, visit the consortium’s official website.'], link: ['Visit the consortium', 'https://sto-consortium.org/']},
-  preview: {title: 'A preview of the next chapter.', tag: 'DESIGN DEMO · OCTOBER 2026', paragraphs: ['This is a working design demo for STOC General Meeting 2027. Brisbane is the confirmed host city supplied for this demo. Dates, venue, official theme, agenda, speakers, committee, sponsors and registration remain unconfirmed.', 'Agenda slots and speaker cards are placeholders. This preview is not an official announcement or an active registration service.']},
-  credits: {title: 'A sense of place and community.', tag: 'IMAGE CREDITS', paragraphs: ['Brisbane skyline: Brisbane Local Marketing, via Unsplash. The photograph depicts the city and is not a confirmed meeting venue.', 'The STOC text treatment and dot motif are a concept wordmark for this demo, not a replacement for the official logo. Fonts: Manrope and DM Sans, distributed under the SIL Open Font License.'], links: [['Brisbane photograph', 'https://unsplash.com/photos/RJII3O7CTeo'], ['2026 meeting source', 'https://www.stocgeneralmeeting.com/']]},
+  preview: {title: 'A preview of the next chapter.', tag: 'DESIGN DEMO · NOVEMBER 2026', paragraphs: ['This is a working design demo for STOC General Meeting 2027. The dates (19–21 July 2027), venue (Brisbane Convention and Exhibition Centre), preliminary agenda and organising committee were supplied by the organisers. Session times, speakers, accommodation, sponsors and registration remain unconfirmed.', 'Speaker cards are placeholders. This preview is not an official announcement or an active registration service.']},
+  credits: {title: 'A sense of place and community.', tag: 'IMAGE CREDITS', paragraphs: ['Brisbane skyline: Brisbane Local Marketing, via Unsplash. The photograph shows the city, not the meeting venue.', 'The STOC text treatment and dot motif are a concept wordmark for this demo, not a replacement for the official logo. Fonts: Manrope and DM Sans, distributed under the SIL Open Font License.'], links: [['Brisbane photograph', 'https://unsplash.com/photos/RJII3O7CTeo'], ['2026 meeting source', 'https://www.stocgeneralmeeting.com/']]},
   privacy: {title: 'Your visit, kept simple.', tag: 'PREVIEW PRIVACY', paragraphs: ['This website preview has no registration forms, payment collection or analytics scripts. It sets no application cookies and does not use browser storage.', 'The hosting service may process ordinary request information to deliver the website. External links take you to third-party websites with their own policies. A full meeting privacy notice will be added when registration services are confirmed.']}
 };
 
@@ -81,8 +80,11 @@ $$('.day-tab').forEach(tab => {
   tab.addEventListener('keydown', event => {
     if (['ArrowRight', 'ArrowDown', 'ArrowLeft', 'ArrowUp', 'Home', 'End'].includes(event.key)) {
       event.preventDefault();
-      const target = event.key === 'Home' ? 'day1' : event.key === 'End' ? 'day2' : tab.dataset.day === 'day1' ? 'day2' : 'day1';
-      activateDay(target, true);
+      const tabs = $$('.day-tab');
+      const index = tabs.indexOf(tab);
+      const step = ['ArrowRight', 'ArrowDown'].includes(event.key) ? 1 : -1;
+      const next = event.key === 'Home' ? 0 : event.key === 'End' ? tabs.length - 1 : (index + step + tabs.length) % tabs.length;
+      activateDay(tabs[next].dataset.day, true);
     }
   });
 });
@@ -90,16 +92,56 @@ $$('.day-tab').forEach(tab => {
 function renderProgramme() {
   Object.entries(content.programme).forEach(([day, sessions]) => {
     const panel = $(`#${day}-panel`);
+    if (!panel) return;
     sessions.forEach(session => {
-      const details = element('details', 'session');
+      const details = element('details', session.kind ? `session is-${session.kind}` : 'session');
       const summary = element('summary', 'session-summary');
       const text = element('div', 'session-text');
-      text.append(element('span', 'session-type', session.type), element('h3', '', session.title));
+      const heading = element('h3', '', session.title);
+      if (session.tag) heading.append(element('span', 'session-tag', session.tag));
+      text.append(element('span', 'session-type', session.type), heading);
       summary.append(element('span', 'session-period', session.period), text, element('span', 'session-expand', '+'));
       details.append(summary, element('p', 'session-description', session.description));
       panel.append(details);
     });
   });
+}
+
+function initials(name) {
+  return name.replace(/^(A\/Prof|Prof|Dr)\.?\s+/i, '').split(/\s+/).map(part => part[0]).join('').slice(0, 2).toUpperCase();
+}
+
+function renderCommittee() {
+  const grid = $('#committee-grid');
+  const members = content.committee || [];
+  members.forEach((member, index) => {
+    const card = element('article', 'member');
+    const portrait = element('div', 'member-portrait');
+    if (member.photo) {
+      const img = element('img');
+      img.src = member.photo;
+      img.alt = `Portrait of ${member.name}`;
+      img.loading = 'lazy';
+      portrait.append(img);
+    } else {
+      portrait.classList.add('is-monogram');
+      portrait.setAttribute('aria-hidden', 'true');
+      portrait.append(element('span', 'member-initials', initials(member.name)));
+    }
+    portrait.append(element('span', 'member-index', String(index + 1).padStart(2, '0')));
+    const info = element('div', 'member-info');
+    info.append(element('h3', '', member.name), element('p', 'member-role', member.role), element('span', 'member-org', member.organisation));
+    card.append(portrait, info);
+    grid.append(card);
+  });
+  const organisations = [...new Set(members.map(member => member.organisation))];
+  if (!organisations.length) return;
+  const summary = element('aside', 'committee-summary');
+  summary.append(element('span', 'committee-summary-label', 'INSTITUTIONS REPRESENTED'));
+  const list = element('ul');
+  organisations.forEach(name => list.append(element('li', '', name)));
+  summary.append(list);
+  grid.append(summary);
 }
 
 function configureRegistration() {
@@ -126,10 +168,12 @@ async function start() {
     if (!response.ok) throw new Error('Content unavailable');
     content = await response.json();
     renderProgramme();
+    renderCommittee();
     configureRegistration();
     document.documentElement.dataset.ready = 'true';
   } catch (error) {
-    $$('#day1-panel, #day2-panel').forEach(panel => panel.append(element('p', 'content-error', 'Agenda placeholders could not load. Please refresh the page.')));
+    $$('[role=tabpanel]').forEach(panel => panel.append(element('p', 'content-error', 'The agenda could not load. Please refresh the page.')));
+    $('#committee-grid').append(element('p', 'content-error', 'Committee details could not load. Please refresh the page.'));
     document.documentElement.dataset.ready = 'error';
     console.error('STOC preview content failed to load:', error);
   }
