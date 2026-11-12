@@ -108,3 +108,21 @@
 .committee-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 13px}.member-initials{font-size:44px;left:12px;bottom:8px}.member-index{right:10px;top:10px;font-size:7px}.member-info{padding-top:13px}.member-info h3{font-size:15px;letter-spacing:-.4px;margin-bottom:5px}.member-role{font-size:10.5px}.member-org{font-size:7px;margin-top:10px;padding:5px 6px 4px;letter-spacing:.9px}
 .committee-summary{padding:18px 15px}.committee-summary-label{font-size:7px;letter-spacing:1px}.committee-summary li{font-size:14px;padding:9px 0}
 .venue-facts{margin:24px 0 28px}.venue-facts>div{grid-template-columns:1fr;gap:6px;padding:13px 0}.venue-facts dt{padding-top:0;font-size:8px}}
+/* Print / PDF export */
+@page{size:A4;margin:0}
+@media print{
+html,body{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+html{scroll-behavior:auto}
+.skip-link,.menu-toggle,.mobile-nav,.header-actions,.day-tabs,.programme-sidebar>.text-link,.noscript-notice,.info-dialog,.back-top{display:none!important}
+[role=tabpanel][hidden]{display:block!important}
+[role=tabpanel]{margin-bottom:28px}
+[role=tabpanel]::before{display:block;font-size:10px;letter-spacing:1.6px;font-weight:600;color:var(--green);padding:0 0 12px}
+#day1-panel::before{content:'DAY 01 · MON 19 JULY'}
+#day2-panel::before{content:'DAY 02 · TUE 20 JULY'}
+#day3-panel::before{content:'DAY 03 · WED 21 JULY'}
+.session,.member,.committee-summary,.venue-facts>div,.event-strip,.speaker-card,.topic-list>div,.closing-section{break-inside:avoid}
+h2,.section-heading,.section-kicker{break-after:avoid}
+.brisbane-section,.closing-section,.site-footer,.committee-grid,.registration-panel,.register-layout{break-inside:avoid}
+.speaker-grid{break-inside:auto}.committee-section{break-before:page}
+.button:hover,.speaker-card:hover img{transform:none}
+}
