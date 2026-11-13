@@ -19,7 +19,7 @@ const modalCopy = {
   travel: {title: 'Brisbane is the beginning.', tag: 'VENUE CONFIRMED', paragraphs: ['STOC General Meeting 2027 takes place from 19 to 21 July 2027 at the Brisbane Convention and Exhibition Centre in Brisbane, Australia.', 'Recommended accommodation, local transport and invitation-letter information will be published when arrangements are confirmed.'], link: ['View the venue on the map', 'https://www.google.com/maps/search/?api=1&query=Brisbane+Convention+and+Exhibition+Centre']},
   sponsorship: {title: 'Make space for discovery.', tag: 'PARTNERSHIPS FOR 2027', paragraphs: ['The 2027 sponsorship prospectus, partnership packages and enquiry contact will be added when approved by the organisers.', 'No sponsorship commitments or payments are accepted through this preview. No companies are presented as confirmed 2027 sponsors.']},
   contact: {title: 'Stay connected.', tag: 'CONTACT DETAILS TO FOLLOW', paragraphs: ['The official 2027 meeting contact will be added once confirmed by the organisers.', 'For information about STOC itself, visit the consortium’s official website.'], link: ['Visit the consortium', 'https://sto-consortium.org/']},
-  preview: {title: 'A preview of the next chapter.', tag: 'DESIGN DEMO · NOVEMBER 2026', paragraphs: ['This is a working design demo for STOC General Meeting 2027. The dates (19–21 July 2027), venue (Brisbane Convention and Exhibition Centre), preliminary agenda and organising committee were supplied by the organisers. Session times, speakers, accommodation, sponsors and registration remain unconfirmed.', 'Speaker cards are placeholders. This preview is not an official announcement or an active registration service.']},
+  preview: {title: 'A preview of the next chapter.', tag: 'DESIGN DEMO · NOVEMBER 2026', paragraphs: ['This is a working design demo for STOC General Meeting 2027. The dates (19–21 July 2027), venue (Brisbane Convention and Exhibition Centre), preliminary agenda and organising committee were supplied by the organisers. Six confirmed speakers are listed; session times, further speakers, accommodation, sponsors and registration remain unconfirmed.', 'Speaker and committee photos come from public institutional or conference pages. This preview is not an official announcement or an active registration service.']},
   credits: {title: 'A sense of place and community.', tag: 'IMAGE CREDITS', paragraphs: ['Aerial view of the Brisbane River: jimmy LIANG, via Unsplash (Unsplash License). Brisbane Convention & Exhibition Centre: Brisbane Marketing and BCEC, released into the public domain, via Wikimedia Commons. South Bank riverside promenade and the koala: Kgbo, via Wikimedia Commons, CC BY-SA 4.0. Photographs are cropped and resized.', 'The STOC logo belongs to the Spatiotemporal Omics Consortium. Fonts: Manrope and DM Sans, distributed under the SIL Open Font License.'], links: [['Aerial river photograph', 'https://unsplash.com/photos/i_nhFN0OhlQ'], ['Riverside promenade photograph', 'https://commons.wikimedia.org/wiki/File:Promenade_along_the_river,_South_Bank_Parklands_,_Brisbane,_2020.jpg'], ['Convention centre photograph', 'https://commons.wikimedia.org/wiki/File:Brisbane_BCEC_Exterior.jpg'], ['Koala photograph', 'https://commons.wikimedia.org/wiki/File:Koalas_at_Lone_Pine_Koala_Sanctuary,_January_2020,_01.jpg'], ['CC BY-SA 4.0 licence', 'https://creativecommons.org/licenses/by-sa/4.0/'], ['2026 meeting source', 'https://www.stocgeneralmeeting.com/']]},
   privacy: {title: 'Your visit, kept simple.', tag: 'PREVIEW PRIVACY', paragraphs: ['This website preview has no registration forms, payment collection or analytics scripts. It sets no application cookies and does not use browser storage.', 'The hosting service may process ordinary request information to deliver the website. External links take you to third-party websites with their own policies. A full meeting privacy notice will be added when registration services are confirmed.']}
 };
@@ -100,11 +100,78 @@ function renderProgramme() {
       const heading = element('h3', '', session.title);
       if (session.tag) heading.append(element('span', 'session-tag', session.tag));
       text.append(element('span', 'session-type', session.type), heading);
+      const speakers = (content.speakers || []).filter(speaker => speaker.session === session.type);
+      if (speakers.length) text.append(element('span', 'session-speakers-inline', `With ${speakers.map(speaker => speaker.name).join(', ')}`));
       summary.append(element('span', 'session-period', session.period), text, element('span', 'session-expand', '+'));
       details.append(summary, element('p', 'session-description', session.description));
+      if (speakers.length) {
+        const list = element('ul', 'session-speakers');
+        speakers.forEach(speaker => {
+          const item = element('li');
+          item.append(profileLink(speaker), element('span', '', speaker.organisation));
+          list.append(item);
+        });
+        details.append(list);
+      }
       panel.append(details);
     });
   });
+}
+
+function profileLink(person) {
+  if (!person.url) return element('span', '', person.name);
+  const link = element('a', 'member-link');
+  link.href = person.url;
+  link.target = '_blank';
+  link.rel = 'noopener noreferrer';
+  // Keep the arrow on the same line as the last word of the name
+  const words = person.name.split(' ');
+  const last = words.pop();
+  const tail = element('span', 'member-link-tail', last);
+  const arrow = element('span', 'member-link-arrow', '↗');
+  arrow.setAttribute('aria-hidden', 'true');
+  tail.append(arrow);
+  link.append(words.length ? `${words.join(' ')} ` : '', tail);
+  return link;
+}
+
+function renderSpeakers() {
+  const grid = $('#speaker-grid');
+  const speakers = content.speakers || [];
+  if (!grid || !speakers.length) return;
+  const sessionTitles = Object.fromEntries(Object.values(content.programme).flat().map(session => [session.type, session.title]));
+  grid.replaceChildren();
+  speakers.forEach((speaker, index) => {
+    const card = element('article', 'speaker-card');
+    const photo = element('a', 'speaker-photo');
+    photo.href = speaker.url;
+    photo.target = '_blank';
+    photo.rel = 'noopener noreferrer';
+    photo.tabIndex = -1;
+    photo.setAttribute('aria-hidden', 'true');
+    const img = element('img');
+    img.src = speaker.photo;
+    img.alt = '';
+    img.loading = 'lazy';
+    photo.append(img, element('span', 'speaker-year', sessionTitles[speaker.session] || speaker.session), element('span', 'speaker-arrow', '↗'));
+    const info = element('div', 'speaker-info');
+    const heading = element('h3');
+    heading.append(profileLink(speaker));
+    info.append(element('span', 'speaker-index', String(index + 1).padStart(2, '0')), heading, element('p', '', speaker.role), element('p', 'speaker-org', speaker.organisation), element('span', 'speaker-country', speaker.country));
+    card.append(photo, info);
+    grid.append(card);
+  });
+  // Fill the last row with "to be announced" cards
+  const columns = 4;
+  const remainder = speakers.length % columns;
+  for (let i = 0; remainder && i < columns - remainder; i += 1) {
+    const placeholder = element('article', 'speaker-placeholder');
+    const box = element('div', 'speaker-placeholder-photo');
+    box.setAttribute('aria-hidden', 'true');
+    box.append(element('span', '', 'STOC 2027'), element('strong', '', 'TBA'));
+    placeholder.append(box, element('h3', '', 'More speakers'), element('p', '', 'To be announced'));
+    grid.append(placeholder);
+  }
 }
 
 function initials(name) {
@@ -131,17 +198,7 @@ function renderCommittee() {
     portrait.append(element('span', 'member-index', String(index + 1).padStart(2, '0')));
     const info = element('div', 'member-info');
     const heading = element('h3');
-    if (member.url) {
-      const link = element('a', 'member-link', member.name);
-      link.href = member.url;
-      link.target = '_blank';
-      link.rel = 'noopener noreferrer';
-      link.append(element('span', 'member-link-arrow', '↗'));
-      link.lastChild.setAttribute('aria-hidden', 'true');
-      heading.append(link);
-    } else {
-      heading.textContent = member.name;
-    }
+    heading.append(profileLink(member));
     info.append(heading, element('p', 'member-role', member.role), element('span', 'member-org', member.organisation));
     card.append(portrait, info);
     grid.append(card);
@@ -180,6 +237,7 @@ async function start() {
     if (!response.ok) throw new Error('Content unavailable');
     content = await response.json();
     renderProgramme();
+    renderSpeakers();
     renderCommittee();
     configureRegistration();
     document.documentElement.dataset.ready = 'true';

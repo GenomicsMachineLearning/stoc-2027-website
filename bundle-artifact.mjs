@@ -1,5 +1,6 @@
 import { readFile, writeFile, copyFile, mkdir } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
+import { dirname } from 'node:path';
 // Packs dist/ into dist-artifact/ for the Claude artifact: CSS, fonts and script inlined; content.json, the logo and photos stay as side files.
 const dist = fileURLToPath(new URL('dist', import.meta.url));
 const out = fileURLToPath(new URL('dist-artifact', import.meta.url));
@@ -19,8 +20,8 @@ for (const asset of ['stoc-logo.png','stoc-logo-light.png','hero-river.jpg','sou
   await copyFile(`${dist}/assets/${asset}`, `${out}/assets/${asset}`);
 }
 const content = JSON.parse(await readFile(`${dist}/content.json`, 'utf8'));
-for (const photo of (content.committee || []).map(member => member.photo).filter(Boolean)) {
-  await mkdir(`${out}/assets/committee`, {recursive: true});
+for (const photo of [...(content.committee || []), ...(content.speakers || [])].map(person => person.photo).filter(Boolean)) {
+  await mkdir(dirname(`${out}/${photo}`), {recursive: true});
   await copyFile(`${dist}/${photo}`, `${out}/${photo}`);
 }
 console.log('bundle bytes', page.length);

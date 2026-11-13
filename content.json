@@ -24,19 +24,19 @@
         "period": "Time TBA",
         "type": "SESSION 01",
         "title": "STOC Cancer",
-        "description": "Session time, chairs and speakers to be announced."
+        "description": "Session time and chairs to be announced. More speakers will be added as they are confirmed."
       },
       {
         "period": "Time TBA",
         "type": "SESSION 02",
         "title": "STOC Plant",
-        "description": "Session time, chairs and speakers to be announced."
+        "description": "Session time and chairs to be announced. More speakers will be added as they are confirmed."
       },
       {
         "period": "Time TBA",
         "type": "SESSION 03",
         "title": "STOC Neuro",
-        "description": "Session time, chairs and speakers to be announced."
+        "description": "Session time and chairs to be announced. More speakers will be added as they are confirmed."
       },
       {
         "kind": "social",
@@ -52,13 +52,13 @@
         "period": "Time TBA",
         "type": "SESSION 04",
         "title": "STOC Infection",
-        "description": "Session time, chairs and speakers to be announced."
+        "description": "Session time and chairs to be announced. More speakers will be added as they are confirmed."
       },
       {
         "period": "Time TBA",
         "type": "SESSION 05",
         "title": "Human Genome Project 2",
-        "description": "Session time, chairs and speakers to be announced."
+        "description": "Session time and chairs to be announced. More speakers will be added as they are confirmed."
       },
       {
         "period": "Time TBA",
@@ -86,6 +86,62 @@
       }
     ]
   },
+  "speakers": [
+    {
+      "name": "Dr Liang Wu",
+      "role": "Chief Scientist, Spatiotemporal Pathology Project",
+      "organisation": "BGI-Research",
+      "country": "China",
+      "session": "SESSION 01",
+      "url": "https://en.genomics.cn/news-6590.html",
+      "photo": "assets/speakers/liang-wu.jpg"
+    },
+    {
+      "name": "Prof Rajeev Varshney",
+      "role": "Director, Centre for Crop and Food Innovation",
+      "organisation": "Murdoch University",
+      "country": "Australia",
+      "session": "SESSION 02",
+      "url": "https://researchportal.murdoch.edu.au/esploro/profile/rajeev_varshney/overview?institution=61MUN_INST",
+      "photo": "assets/speakers/rajeev-varshney.jpg"
+    },
+    {
+      "name": "Emeritus Prof Robert Henry",
+      "role": "Plant genomics; former Director, QAAFI",
+      "organisation": "The University of Queensland",
+      "country": "Australia",
+      "session": "SESSION 02",
+      "url": "https://about.uq.edu.au/experts/1005",
+      "photo": "assets/speakers/robert-henry.jpg"
+    },
+    {
+      "name": "Dr Jan Mulder",
+      "role": "Group Leader, Human Protein Atlas brain profiling",
+      "organisation": "Karolinska Institutet",
+      "country": "Sweden",
+      "session": "SESSION 03",
+      "url": "https://ki.se/en/people/jan-mulder",
+      "photo": "assets/speakers/jan-mulder.jpg"
+    },
+    {
+      "name": "Prof George Fu Gao",
+      "role": "Director, CAS Key Laboratory of Pathogenic Microbiology and Immunology",
+      "organisation": "Institute of Microbiology, Chinese Academy of Sciences",
+      "country": "China",
+      "session": "SESSION 04",
+      "url": "https://www.hkias.cityu.edu.hk/en/our-people/senior-fellows/professor-george-fu-gao",
+      "photo": "assets/speakers/george-gao.jpg"
+    },
+    {
+      "name": "Dr Piero Carninci",
+      "role": "Head, Genomics Research Centre",
+      "organisation": "Human Technopole",
+      "country": "Italy",
+      "session": "SESSION 05",
+      "url": "https://humantechnopole.it/en/people/piero-carninci/",
+      "photo": "assets/speakers/piero-carninci.jpg"
+    }
+  ],
   "committee": [
     {
       "name": "A/Prof Quan Nguyen",
