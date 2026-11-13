@@ -15,7 +15,7 @@ const js = await readFile(`${dist}/app.js`, 'utf8');
 const page = `<title>STOC General Meeting 2027</title>\n<meta name="robots" content="noindex, nofollow">\n<style>\n${css}</style>\n<div id="top">${body}</div>\n<script>\n${js}\n</script>\n`;
 await writeFile(`${out}/index.html`, page);
 await copyFile(`${dist}/content.json`, `${out}/content.json`);
-for (const asset of ['stoc-logo.png','stoc-logo-light.png','hero-southbank.jpg','southbank-arbour.jpg','koala.jpg','kangaroo.jpg']) {
+for (const asset of ['stoc-logo.png','stoc-logo-light.png','hero-river.jpg','southbank-promenade.jpg','bcec-night.jpg','koala.jpg']) {
   await copyFile(`${dist}/assets/${asset}`, `${out}/assets/${asset}`);
 }
 console.log('bundle bytes', page.length);
