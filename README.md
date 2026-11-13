@@ -24,7 +24,7 @@
 
 ## 更新 Claude artifact
 
-运行 `npm run build:artifact`，会生成 `dist-artifact/`（CSS、字体和脚本已内联，另有 `content.json` 和 `assets/brisbane.jpg`），用它发布到 artifact 同一个链接。
+运行 `npm run build:artifact`，会生成 `dist-artifact/`（CSS、字体和脚本已内联，另有 `content.json`、Logo 和照片），用它发布到 artifact 同一个链接。
 
 ## 本地查看
 

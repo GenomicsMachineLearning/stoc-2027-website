@@ -4,7 +4,7 @@ const output = new URL('dist/', root);
 await rm(output, {recursive:true, force:true});
 await mkdir(new URL('assets/', output), {recursive:true});
 for (const file of ['index.html','styles.css','app.js','content.json','robots.txt','_headers']) await copyFile(new URL(file,root), new URL(file,output));
-for (const asset of ['brisbane.jpg','favicon.svg','manrope-400.ttf','manrope-800.ttf','dm-sans-400.ttf','dm-sans-600.ttf','manrope-OFL.txt','dm-sans-OFL.txt']) {
+for (const asset of ['stoc-logo.png','stoc-logo-light.png','favicon.png','apple-touch-icon.png','hero-southbank.jpg','southbank-arbour.jpg','koala.jpg','kangaroo.jpg','manrope-400.ttf','manrope-800.ttf','dm-sans-400.ttf','dm-sans-600.ttf','manrope-OFL.txt','dm-sans-OFL.txt']) {
   await copyFile(new URL(`assets/${asset}`,root), new URL(`assets/${asset}`,output));
 }
 console.log('Built dist/ — deploy this directory to a static host.');
