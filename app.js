@@ -130,7 +130,19 @@ function renderCommittee() {
     }
     portrait.append(element('span', 'member-index', String(index + 1).padStart(2, '0')));
     const info = element('div', 'member-info');
-    info.append(element('h3', '', member.name), element('p', 'member-role', member.role), element('span', 'member-org', member.organisation));
+    const heading = element('h3');
+    if (member.url) {
+      const link = element('a', 'member-link', member.name);
+      link.href = member.url;
+      link.target = '_blank';
+      link.rel = 'noopener noreferrer';
+      link.append(element('span', 'member-link-arrow', '↗'));
+      link.lastChild.setAttribute('aria-hidden', 'true');
+      heading.append(link);
+    } else {
+      heading.textContent = member.name;
+    }
+    info.append(heading, element('p', 'member-role', member.role), element('span', 'member-org', member.organisation));
     card.append(portrait, info);
     grid.append(card);
   });

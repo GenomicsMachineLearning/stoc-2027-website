@@ -1,4 +1,4 @@
-import { mkdir, copyFile, rm } from 'node:fs/promises';
+import { mkdir, copyFile, rm, readFile } from 'node:fs/promises';
 const root = new URL('.', import.meta.url);
 const output = new URL('dist/', root);
 await rm(output, {recursive:true, force:true});
@@ -7,4 +7,9 @@ for (const file of ['index.html','styles.css','app.js','content.json','robots.tx
 for (const asset of ['stoc-logo.png','stoc-logo-light.png','favicon.png','apple-touch-icon.png','hero-river.jpg','southbank-promenade.jpg','bcec-night.jpg','koala.jpg','manrope-400.ttf','manrope-800.ttf','dm-sans-400.ttf','dm-sans-600.ttf','manrope-OFL.txt','dm-sans-OFL.txt']) {
   await copyFile(new URL(`assets/${asset}`,root), new URL(`assets/${asset}`,output));
 }
+// Committee photos listed in content.json
+const content = JSON.parse(await readFile(new URL('content.json', root), 'utf8'));
+const photos = (content.committee || []).map(member => member.photo).filter(Boolean);
+if (photos.length) await mkdir(new URL('assets/committee/', output), {recursive:true});
+for (const photo of photos) await copyFile(new URL(photo, root), new URL(photo, output));
 console.log('Built dist/ — deploy this directory to a static host.');

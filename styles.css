@@ -138,6 +138,12 @@
 .hero-location{padding:7px 10px 6px}
 .brisbane-gallery figcaption{left:10px;bottom:10px;padding:6px 8px 5px;font-size:7px;letter-spacing:1px}.brisbane-gallery figcaption span{font-size:9px}}
 @media(max-width:360px){.brand-logo{height:38px}.wordmark{gap:8px}}
+/* Committee photos and profile links */
+.member-portrait img{object-fit:cover;object-position:center 20%;filter:saturate(.92)}
+.member-link{display:inline;background-image:linear-gradient(currentColor,currentColor);background-size:0 1px;background-repeat:no-repeat;background-position:0 100%;transition:background-size .25s,color .2s}
+.member-link:hover,.member-link:focus-visible{color:#0b5449;background-size:100% 1px}
+.member-link-arrow{display:inline-block;margin-left:6px;font-family:var(--sans);font-weight:400;font-size:.8em;color:#7d8c78;transition:transform .2s,color .2s}
+.member-link:hover .member-link-arrow{transform:translate(2px,-2px);color:var(--green)}
 /* Print / PDF export */
 @page{size:A4;margin:0}
 @media print{

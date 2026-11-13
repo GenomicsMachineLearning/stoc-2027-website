@@ -18,4 +18,9 @@ await copyFile(`${dist}/content.json`, `${out}/content.json`);
 for (const asset of ['stoc-logo.png','stoc-logo-light.png','hero-river.jpg','southbank-promenade.jpg','bcec-night.jpg','koala.jpg']) {
   await copyFile(`${dist}/assets/${asset}`, `${out}/assets/${asset}`);
 }
+const content = JSON.parse(await readFile(`${dist}/content.json`, 'utf8'));
+for (const photo of (content.committee || []).map(member => member.photo).filter(Boolean)) {
+  await mkdir(`${out}/assets/committee`, {recursive: true});
+  await copyFile(`${dist}/${photo}`, `${out}/${photo}`);
+}
 console.log('bundle bytes', page.length);
