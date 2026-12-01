@@ -216,8 +216,9 @@ function renderCommittee() {
 function configureRegistration() {
   // A confirmed external booking URL can be enabled without changing the page.
   // apiEndpoint is reserved for a future form integration; no request is made here.
+  // The header Register button is the only registration link on the page.
   const config = content.registration;
-  const button = $('#registration-action');
+  const button = $('#register-button');
   if (config?.status !== 'open' || !config.externalUrl) return;
   let destination;
   try {
@@ -225,10 +226,10 @@ function configureRegistration() {
     if (destination.protocol !== 'https:') return;
   } catch { return; }
   $('#registration-label').textContent = 'REGISTRATION OPEN';
-  $('#registration-status').textContent = 'Continue to the official registration platform for booking details and availability.';
-  $('#registration-action-label').textContent = 'Register now';
-  button.disabled = false;
-  button.addEventListener('click', () => window.location.assign(destination.href));
+  $('#registration-status').textContent = 'Registration is open. Use the Register button at the top of the page to continue to the official registration platform.';
+  button.href = destination.href;
+  button.target = '_blank';
+  button.rel = 'noopener noreferrer';
 }
 
 async function start() {

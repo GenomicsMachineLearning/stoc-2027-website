@@ -61,7 +61,8 @@ npm run dev
 
 - 桌面导航提供 Agenda 和 Register 入口；手机菜单也有对应入口。
 - Agenda 锚点：`#agenda`。日程在 `content.json` 的 `programme.day1` / `day2` / `day3`；`kind` 为 `social` 或 `workshop` 时显示标签（`tag`）。组委会锚点：`#committee`，场地锚点：`#venue`。
-- Register 锚点：`#register`。目前按钮禁用，明确显示报名尚未开放；不收集任何信息。
+- Register：全站只有页面顶端一个 Register 按钮，目前跳到 `#register` 报名说明区块。`content.json` 里 `registration.status` 设为 `open` 并填上 `externalUrl`（https）后，这个按钮会直接打开官方报名平台。不收集任何信息。
+- Sponsors 区块锚点：`#sponsors`（原 Community 区块，只保留赞助合作一行）。
 
 报名配置位于 `content.json`：
 
