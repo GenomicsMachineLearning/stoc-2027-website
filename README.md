@@ -1,4 +1,11 @@
-# STOC General Meeting 2027 — Brisbane Demo
+# STOC General Meeting 2027
+
+Website for the STOC General Meeting 2027 (28–30 July 2027, RBWH Education Centre, Brisbane). Plain HTML, CSS and JavaScript, no dependencies.
+
+- Live site: https://genomicsmachinelearning.github.io/stoc-2027-website/
+- Most content (agenda, speakers, committee, registration link) is in `content.json`.
+- Run locally with `npm run dev`. Every push to `main` builds and deploys the site through GitHub Actions.
+- Photo credits and licences: `docs/素材来源.md`. Photos are not covered by a blanket licence for reuse.
 
 一个可以持续修改的英文会议网站 Demo，参考 https://www.stocgeneralmeeting.com/ 的 2026 年会议结构。保留绿色品牌方向，以 Brisbane 城市照片、大标题和清晰的信息层级重新设计。
 
@@ -8,19 +15,17 @@
 - 组织者确认（2026-12-14 更新）：日期 28–30 July 2027（周三至周五）；场地 RBWH Education Centre, Brisbane。原定的 19–21 July 和 Brisbane Convention and Exhibition Centre 已作废。初步议程（Day 1–2 共六个 session，Day 3 闭门 workshops）；组委会 7 位成员及简介；6 位讲者。
 - 待确认：每日具体时间、推荐住宿、官方主题、讲者、组委会照片、赞助商、票价、报名平台及官方联系邮箱。
 - Agenda 为三天初步议程，时间显示 Time TBA。组委会照片未提供前，用姓名缩写方块代替；在 `content.json` 的 `committee[].photo` 填入图片路径（如 `assets/committee/quan-nguyen.jpg`）即可替换。
-- 讲者区仅显示 TBA 占位，不包含具体人物的姓名、照片或简介。
+- 讲者区显示已确认的讲者，其余位置为 TBA 占位。
 - 2026 年原站仍是外部参考站，当前项目没有原站或旧域名的管理权限。
-- 本地 Demo 用于继续修改；另配置 Sites 在线评审版，供他人通过链接查看。没有购买独立域名或切换原会议网站。
+- 没有购买独立域名或切换原会议网站。
 
-## 在线评审版
+## 线上地址
 
-托管地址：https://stoc-2027-brisbane-review.smokyegret132.chatgpt.site
+网站托管在 GitHub Pages：https://genomicsmachinelearning.github.io/stoc-2027-website/
 
-该地址用于分享当前 Demo。首次部署完成后，其他人可以通过链接查看，无须运行本地服务器。页面保留 Preview 标识和 `noindex` 设置；`noindex` 不是密码保护。
+推送到 `main` 后，`.github/workflows/pages.yml` 会自动构建并部署，通常一两分钟生效。页面仍保留 Preview 标识和 `noindex`，搜索引擎不会收录；`noindex` 不是密码保护，知道链接的人都能访问。
 
-后续修改本地源码后，需要将新版本发布到同一个 Sites 项目，在线地址才会更新。本地刷新不会自动更新在线版本。站点身份保存在 `.openai/hosting.json`，后续发布应复用该项目，避免创建重复站点。
-
-部署文件只包含当前页面实际使用的资源；旧人物照片和本地 QA 文件不进入部署包。
+旧的 ChatGPT Sites 评审版已不再更新。
 
 ## 更新 Claude artifact
 
@@ -31,7 +36,6 @@
 需要 Node.js，无第三方依赖，不需要 `npm install`。
 
 ```sh
-cd "/Users/joeyli/Documents/STOC-2027-Website/stoc-2027-demo"
 npm run dev
 ```
 
