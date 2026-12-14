@@ -23,7 +23,7 @@ The structure draws on the 2026 meeting website, https://www.stocgeneralmeeting.
 
 The site is hosted on GitHub Pages: https://genomicsmachinelearning.github.io/stoc-2027-website/
 
-After a push to `main`, `.github/workflows/pages.yml` builds and deploys the site, usually within a minute or two. The page still shows the preview bar and carries `noindex`, so search engines will not list it. `noindex` is not password protection: anyone with the link can open the site.
+After a push to `main`, `.github/workflows/pages.yml` builds and deploys the site, usually within a minute or two. The site is public and open to search engines. Every push is therefore a public release.
 
 The earlier ChatGPT Sites review version is no longer updated.
 
@@ -55,7 +55,7 @@ Open the site through the local server, not by double-clicking the HTML file. Th
 | `app.js` | Agenda, people cards, pop-ups and their text, and mobile navigation |
 | `assets/` | Local images, fonts, logo and favicon |
 | `docs/launch-and-domain-guide.md` | Buying a domain, hosting, DNS, going live and later updates |
-| `docs/asset-sources.md` | Image and font sources, and the permissions to confirm before the official launch |
+| `docs/asset-sources.md` | Image and font sources, and the permissions still to be confirmed |
 
 There is no admin interface. If several non-technical people need to maintain the site later, a CMS can be added.
 
@@ -110,15 +110,12 @@ This creates `dist/`, the static site. GitHub Actions runs the same command on e
 
 `dist/` is build output. Edit the source files, not this folder.
 
-## Before the official launch
+## Still to do
 
-1. Finalise the content, and check every year, date, organisation name and affiliation.
-2. Confirm permission to use the photos of people.
-3. Add the confirmed registration link, and check registration, prices, deadlines and confirmation emails.
-4. Settle the privacy notice, analytics approach and contact details.
-5. Remove the preview bar and demo notes, or keep a "coming soon" status that matches the actual stage.
-6. Remove `noindex` from the HTML, allow indexing in `robots.txt`, and delete the `X-Robots-Tag` line in `_headers`. Change all three together.
-7. Add a canonical URL, full share-image URLs and a sitemap for the final domain, and add Event structured data.
-8. Test on real phones, tablets and computers, including images, external links, HTTPS and the redirect between the root domain and `www`.
+The site went official on 2026-12-14: the preview bar and demo notes are gone, and search engines may list it.
 
-`noindex` only limits search indexing and does not replace access control. The site has no user accounts.
+1. Ask every speaker and committee member to confirm that their photo may be used, or to supply one. Check Liang Wu's current title.
+2. Add daily times, further speakers, accommodation, sponsors and a contact email as they are confirmed.
+3. Add the registration link, and check registration, prices, deadlines and confirmation emails. Extend the privacy notice at the same time.
+4. If a custom domain is added, update the site address in `index.html` (canonical link, share image and event data), `robots.txt`, `sitemap.xml` and this README.
+5. When dates or venue change, also update the event data in the head of `index.html` and the share image, `assets/share-card.jpg`.

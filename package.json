@@ -1,8 +1,8 @@
 {
-  "name": "stoc-2027-demo",
-  "version": "0.1.0",
+  "name": "stoc-2027-website",
+  "version": "1.0.0",
   "private": true,
-  "description": "A dependency-free STOC General Meeting 2027 website demo for Brisbane.",
+  "description": "Website for the STOC General Meeting 2027 in Brisbane, with no dependencies.",
   "scripts": {
     "dev": "node server.mjs",
     "start": "node server.mjs",

@@ -1,10 +1,10 @@
-# From demo to official meeting website
+# Hosting and domain guide
 
 Written 2026-10-27, updated 2026-12-14. The organisers cannot manage the existing `stocgeneralmeeting.com` domain, so this project plans to use a new one. The existing website stays as it is.
 
 ## Current status
 
-The site is hosted on GitHub Pages at https://genomicsmachinelearning.github.io/stoc-2027-website/ and deploys automatically from `main`. GitHub Pages also supports custom domains, so a new domain can be connected without changing host: https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site
+The site is hosted on GitHub Pages at https://genomicsmachinelearning.github.io/stoc-2027-website/ and deploys automatically from `main`. It became the official website on 2026-12-14: the preview notes and search-indexing limits were removed. GitHub Pages also supports custom domains, so a new domain can be connected without changing host: https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site
 
 The steps below describe the original plan, which uses Cloudflare Pages. It remains an alternative.
 
@@ -76,7 +76,7 @@ If you choose Sites, use the custom domain feature of the published site to get 
 
 ## Step 4: Switch to the official site
 
-Before going live, follow the checklist in the README: replace placeholder content, connect registration, confirm assets and the privacy notice, and remove the three search-indexing restrictions.
+When the new domain is ready, follow the list in the README: confirm remaining content and photo permissions, connect registration, and update the site address in the files it names.
 
 Check the following before sending out the meeting link:
 

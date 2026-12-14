@@ -17,4 +17,4 @@ http.createServer(async (req, res) => {
     res.writeHead(200, {'Content-Type': types[extname(file)] || 'application/octet-stream', 'Cache-Control': 'no-store', 'X-Content-Type-Options': 'nosniff'});
     res.end(data);
   } catch { res.writeHead(404, {'Content-Type':'text/plain; charset=utf-8'}).end('Not found'); }
-}).listen(port, host, () => console.log(`STOC 2027 demo ready: http://${host}:${port}`));
+}).listen(port, host, () => console.log(`STOC 2027 site ready: http://${host}:${port}`));

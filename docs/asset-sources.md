@@ -4,11 +4,11 @@
 
 https://www.stocgeneralmeeting.com/
 
-The 2026 meeting structure, research areas, and past speakers' names and affiliations come from this site. The 2027 Brisbane details were supplied by the organisers. Other 2027 copy is design placeholder text, not an official arrangement.
+The 2026 meeting structure, research areas, and past speakers' names and affiliations come from this site. The 2027 Brisbane details were supplied by the organisers. Other 2027 copy was written for this site.
 
 ## Brisbane photographs (updated 2026-12-14)
 
-All photos are cropped and resized. The "Image credits" pop-up on the site carries the credits and licence links and must stay in place after launch.
+All photos are cropped and resized. The "Image credits" pop-up on the site carries the credits and licence links and must stay in place.
 
 | Local file | Used for | Subject | Author | Licence | Original page |
 |---|---|---|---|---|---|
@@ -25,7 +25,7 @@ All photos are cropped and resized. The "Image credits" pop-up on the site carri
 
 ## Confirmed 2027 speakers (2026-11-13)
 
-The organisers supplied the list. Photos come from public pages of the speakers' institutions, academies or past conferences, or from Wikimedia Commons, and are cropped to 4:5 portraits. Before the official launch, ask each speaker to confirm the photo or supply one. Speaker data is in `speakers` in `content.json`. The `session` field matches a session in the agenda, which then lists its speakers automatically.
+The organisers supplied the list. Photos come from public pages of the speakers' institutions, academies or past conferences, or from Wikimedia Commons, and are cropped to 4:5 portraits. Ask each speaker to confirm the photo or supply one. Speaker data is in `speakers` in `content.json`. The `session` field matches a session in the agenda, which then lists its speakers automatically.
 
 | Speaker | Session | Institution | Photo source | Name links to |
 |---|---|---|---|---|
@@ -36,12 +36,12 @@ The organisers supplied the list. Photos come from public pages of the speakers'
 | Prof George Fu Gao | 04 STOC Infection | Institute of Microbiology, CAS | Royal Society profile (351×351, white space added at the top) https://royalsociety.org/people/george-gao-9377 | https://www.hkias.cityu.edu.hk/en/our-people/senior-fellows/professor-george-fu-gao |
 | Dr Piero Carninci | 05 HGP2 | Human Technopole | Human Technopole profile https://humantechnopole.it/en/people/piero-carninci/ | Same page |
 
-- Liang Wu's title comes from a 2023 BGI interview and may have changed. Check it before launch.
+- Liang Wu's title comes from a 2023 BGI interview and may have changed. Check it.
 - Robert Henry is Affiliate Faculty at VinUniversity. The site gives his institution as UQ.
 
 ## Committee photos and profile links (updated 2026-12-14)
 
-Unless noted otherwise, photos come from members' official institutional pages and are used to introduce the organising committee. Before the official launch, ask each member to confirm the photo or supply one they prefer.
+Unless noted otherwise, photos come from members' official institutional pages and are used to introduce the organising committee. Ask each member to confirm the photo or supply one they prefer.
 
 | Member | Photo | Source | Name links to |
 |---|---|---|---|
