@@ -5,14 +5,14 @@
     "city": "Brisbane",
     "country": "Australia",
     "dates": {
-      "start": "2027-07-19",
-      "end": "2027-07-21",
-      "label": "19–21 July 2027",
+      "start": "2027-07-28",
+      "end": "2027-07-30",
+      "label": "28–30 July 2027",
       "times": null
     },
     "venue": {
-      "name": "Brisbane Convention and Exhibition Centre",
-      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Brisbane+Convention+and+Exhibition+Centre"
+      "name": "RBWH Education Centre",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=RBWH+Education+Centre+Herston+QLD"
     },
     "accommodation": null,
     "contactEmail": null,

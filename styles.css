@@ -126,7 +126,7 @@
 .brisbane-gallery img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
 .brisbane-gallery figure:hover img{transform:scale(1.03)}
 .gallery-main{grid-column:1 / 3}
-.gallery-main img{object-position:50% 52%}
+.gallery-main img{object-position:62% 50%}
 .brisbane-gallery figure:nth-child(2) img{object-position:72% 50%}
 .brisbane-gallery figure:nth-child(3) img{object-position:30% 35%}
 .brisbane-gallery figcaption{position:absolute;left:14px;bottom:14px;right:auto;z-index:1;display:flex;align-items:baseline;gap:9px;background:var(--cream);color:var(--green);padding:7px 10px 6px;font-size:8px;letter-spacing:1.3px;font-weight:600;line-height:1.4}
@@ -161,6 +161,9 @@
 .sponsors-section .partner-row{margin-top:0;border-top:1px solid var(--line);padding:38px 0 0}
 .sponsors-section .partner-row h3{font-size:30px}
 @media(max-width:600px){.sponsors-section .partner-row{padding:27px 0}.sponsors-section .partner-row h3{font-size:24px}}
+/* Portrait frames for speakers, so heads are never cropped */
+.speaker-card .speaker-photo,.speaker-placeholder .speaker-placeholder-photo{height:auto;aspect-ratio:4/5}
+.speaker-grid{row-gap:34px}
 /* Print / PDF export */
 @page{size:A4;margin:0}
 @media print{
@@ -170,9 +173,9 @@ html{scroll-behavior:auto}
 [role=tabpanel][hidden]{display:block!important}
 [role=tabpanel]{margin-bottom:28px}
 [role=tabpanel]::before{display:block;font-size:10px;letter-spacing:1.6px;font-weight:600;color:var(--green);padding:0 0 12px}
-#day1-panel::before{content:'DAY 01 · MON 19 JULY'}
-#day2-panel::before{content:'DAY 02 · TUE 20 JULY'}
-#day3-panel::before{content:'DAY 03 · WED 21 JULY'}
+#day1-panel::before{content:'DAY 01 · WED 28 JULY'}
+#day2-panel::before{content:'DAY 02 · THU 29 JULY'}
+#day3-panel::before{content:'DAY 03 · FRI 30 JULY'}
 .session,.member,.committee-summary,.venue-facts>div,.event-strip,.speaker-card,.topic-list>div,.closing-section{break-inside:avoid}
 h2,.section-heading,.section-kicker{break-after:avoid}
 .brisbane-section,.closing-section,.site-footer,.committee-grid,.registration-panel,.register-layout{break-inside:avoid}

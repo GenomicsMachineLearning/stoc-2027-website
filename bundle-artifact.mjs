@@ -13,10 +13,11 @@ for (const m of css.matchAll(/url\('assets\/([^']+\.ttf)'\)/g)) {
 const html = await readFile(`${dist}/index.html`, 'utf8');
 let body = html.slice(html.indexOf('<body id="top">') + '<body id="top">'.length, html.indexOf('</body>'));
 const js = await readFile(`${dist}/app.js`, 'utf8');
-const page = `<title>STOC General Meeting 2027</title>\n<meta name="robots" content="noindex, nofollow">\n<style>\n${css}</style>\n<div id="top">${body}</div>\n<script>\n${js}\n</script>\n`;
+const search = 'Website preview for STOC General Meeting 2027, a spatial biology and spatiotemporal omics conference in Brisbane, Australia. Shows the dates, preliminary agenda, confirmed speakers, organising committee, venue, sponsorship and registration status. Green conference site with city photography.';
+const page = `<!DOCTYPE html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n<title>STOC General Meeting 2027</title>\n<meta name="claude:search" content="${search}">\n<meta name="robots" content="noindex, nofollow">\n<style>\n${css}</style>\n</head>\n<body>\n<div id="top">${body}</div>\n<script>\n${js}\n</script>\n</body>\n</html>\n`;
 await writeFile(`${out}/index.html`, page);
 await copyFile(`${dist}/content.json`, `${out}/content.json`);
-for (const asset of ['stoc-logo.png','stoc-logo-light.png','hero-river.jpg','southbank-promenade.jpg','bcec-night.jpg','koala.jpg']) {
+for (const asset of ['stoc-logo.png','stoc-logo-light.png','hero-river.jpg','southbank-promenade.jpg','rbwh-entrance.jpg','koala.jpg']) {
   await copyFile(`${dist}/assets/${asset}`, `${out}/assets/${asset}`);
 }
 const content = JSON.parse(await readFile(`${dist}/content.json`, 'utf8'));

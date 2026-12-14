@@ -5,7 +5,7 @@
 ## 当前事实与内容边界
 
 - 用户已确认：2027 年、Brisbane、保留绿色品牌并重做版式。
-- 2026-11-04 组织者确认：日期 19–21 July 2027；场地 Brisbane Convention and Exhibition Centre；初步议程（Day 1–2 共六个 session，Day 3 闭门 workshops）；组委会 7 位成员及简介。
+- 组织者确认（2026-12-14 更新）：日期 28–30 July 2027（周三至周五）；场地 RBWH Education Centre, Brisbane。原定的 19–21 July 和 Brisbane Convention and Exhibition Centre 已作废。初步议程（Day 1–2 共六个 session，Day 3 闭门 workshops）；组委会 7 位成员及简介；6 位讲者。
 - 待确认：每日具体时间、推荐住宿、官方主题、讲者、组委会照片、赞助商、票价、报名平台及官方联系邮箱。
 - Agenda 为三天初步议程，时间显示 Time TBA。组委会照片未提供前，用姓名缩写方块代替；在 `content.json` 的 `committee[].photo` 填入图片路径（如 `assets/committee/quan-nguyen.jpg`）即可替换。
 - 讲者区仅显示 TBA 占位，不包含具体人物的姓名、照片或简介。
