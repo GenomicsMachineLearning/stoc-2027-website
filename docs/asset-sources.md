@@ -41,15 +41,14 @@ The organisers supplied the list. Photos come from public pages of the speakers'
 
 ## Committee profile links (updated 2026-12-15)
 
-The Organising Committee section has no photos. They were removed on 2026-12-15, and the files are no longer in the repository (they remain in its history). Each name links to a profile page.
+The Organising Committee section has no photos. They were removed on 2026-12-15, and the files are no longer in the repository (they remain in its history). Each name links to a profile page. Members appear in this order; Dr Bicheng Yang was removed from the committee list on 2026-12-15.
 
 | Member | Name links to |
 |---|---|
 | A/Prof Quan Nguyen | https://www.qimrb.edu.au/about/our-people/associate-professor-quan-nguyen |
-| Dr Bicheng Yang | https://global-mgitech.com/resources/customer-experience-centre/anz-cec/ (MGI ANZ Customer Experience Centre; no personal page found) |
-| Dr Naga Bandari | https://www.qimrb.edu.au/ncstar/ncstar-our-team |
 | Dr Lipin Loo | https://profiles.sydney.edu.au/lipin.loo |
 | Dr Raymond Yip | https://findaresearcher.wehi.edu.au/yip.r |
+| Dr Naga Bandari | https://www.qimrb.edu.au/ncstar/ncstar-our-team |
 | Dr Chaoyi Li | https://www.qimrb.edu.au/ncstar/ncstar-our-team |
 | Dr Prakrithi Pavithra | https://www.qimrb.edu.au/ncstar/ncstar-our-team |
 

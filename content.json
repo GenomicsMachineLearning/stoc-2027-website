@@ -150,18 +150,6 @@
       "url": "https://www.qimrb.edu.au/about/our-people/associate-professor-quan-nguyen"
     },
     {
-      "name": "Dr Bicheng Yang",
-      "role": "Director, MGI Australia and New Zealand",
-      "organisation": "MGI",
-      "url": "https://global-mgitech.com/resources/customer-experience-centre/anz-cec/"
-    },
-    {
-      "name": "Dr Naga Bandari",
-      "role": "Centre Manager, NCSTAR",
-      "organisation": "QIMR Berghofer",
-      "url": "https://www.qimrb.edu.au/ncstar/ncstar-our-team"
-    },
-    {
       "name": "Dr Lipin Loo",
       "role": "Group Leader, Charles Perkins Centre",
       "organisation": "The University of Sydney",
@@ -172,6 +160,12 @@
       "role": "Senior Research Officer",
       "organisation": "WEHI",
       "url": "https://findaresearcher.wehi.edu.au/yip.r"
+    },
+    {
+      "name": "Dr Naga Bandari",
+      "role": "Centre Manager, NCSTAR",
+      "organisation": "QIMR Berghofer",
+      "url": "https://www.qimrb.edu.au/ncstar/ncstar-our-team"
     },
     {
       "name": "Dr Chaoyi Li",

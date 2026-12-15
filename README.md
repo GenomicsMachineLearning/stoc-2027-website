@@ -12,7 +12,7 @@ The structure draws on the 2026 meeting website, https://www.stocgeneralmeeting.
 ## Confirmed facts and content limits
 
 - Confirmed: the year 2027, Brisbane, and a new layout that keeps the green brand.
-- Confirmed by the organisers (updated 2026-12-14): the dates, 28–30 July 2027 (Wednesday to Friday), and the venue, RBWH Education Centre, Brisbane. The earlier dates (19–21 July) and venue (Brisbane Convention and Exhibition Centre) no longer apply. Also confirmed: the preliminary agenda (six sessions over Days 1–2, closed-door workshops on Day 3), seven organising committee members with short bios, and six speakers.
+- Confirmed by the organisers (updated 2026-12-14): the dates, 28–30 July 2027 (Wednesday to Friday), and the venue, RBWH Education Centre, Brisbane. The earlier dates (19–21 July) and venue (Brisbane Convention and Exhibition Centre) no longer apply. Also confirmed: the preliminary agenda (six sessions over Days 1–2, closed-door workshops on Day 3), the organising committee and its members (six members since 2026-12-15), and six speakers.
 - Still to be confirmed: daily times, recommended accommodation, the official theme, further speakers, sponsors, ticket prices, the registration platform and an official contact email.
 - The agenda is preliminary and shows "Time TBA".
 - The Organising Committee section shows names, roles, institutions and profile links, without photos (removed on 2026-12-15).
