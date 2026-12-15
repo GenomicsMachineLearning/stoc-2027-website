@@ -1,4 +1,5 @@
-import { mkdir, copyFile, rm, readFile } from 'node:fs/promises';
+import { mkdir, copyFile, rm, readFile, writeFile } from 'node:fs/promises';
+import { createHash } from 'node:crypto';
 const root = new URL('.', import.meta.url);
 const output = new URL('dist/', root);
 await rm(output, {recursive:true, force:true});
@@ -14,4 +15,13 @@ for (const photo of photos) {
   await mkdir(new URL('.', new URL(photo, output)), {recursive:true});
   await copyFile(new URL(photo, root), new URL(photo, output));
 }
+// Add a content hash to the CSS and JS links, so a new version is fetched after each change
+const hash = async file => createHash('sha256').update(await readFile(new URL(file, root))).digest('hex').slice(0, 10);
+let page = await readFile(new URL('index.html', output), 'utf8');
+for (const [attr, file] of [['href', 'styles.css'], ['src', 'app.js']]) {
+  const tag = `${attr}="${file}"`;
+  if (!page.includes(tag)) throw new Error(`index.html has no ${tag}`);
+  page = page.replace(tag, `${attr}="${file}?v=${await hash(file)}"`);
+}
+await writeFile(new URL('index.html', output), page);
 console.log('Built dist/ — deploy this directory to a static host.');

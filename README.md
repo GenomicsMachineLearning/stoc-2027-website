@@ -109,7 +109,7 @@ This creates `dist/`, the static site. GitHub Actions runs the same command on e
 - Build output directory: `dist`
 - Root directory: leave empty
 
-`dist/` is build output. Edit the source files, not this folder.
+`dist/` is build output. Edit the source files, not this folder. The build adds a version to the CSS and JS links in `dist/index.html`, and `app.js` asks the server for `content.json` on every visit, so changes appear without waiting for browser caches.
 
 ## Still to do
 

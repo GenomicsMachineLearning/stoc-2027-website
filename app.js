@@ -218,7 +218,8 @@ function configureRegistration() {
 
 async function start() {
   try {
-    const response = await fetch('content.json');
+    // Check with the server every time, so content updates appear straight away
+    const response = await fetch('content.json', {cache: 'no-cache'});
     if (!response.ok) throw new Error('Content unavailable');
     content = await response.json();
     renderProgramme();
