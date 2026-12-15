@@ -13,8 +13,9 @@ The structure draws on the 2026 meeting website, https://www.stocgeneralmeeting.
 
 - Confirmed: the year 2027, Brisbane, and a new layout that keeps the green brand.
 - Confirmed by the organisers (updated 2026-12-14): the dates, 28–30 July 2027 (Wednesday to Friday), and the venue, RBWH Education Centre, Brisbane. The earlier dates (19–21 July) and venue (Brisbane Convention and Exhibition Centre) no longer apply. Also confirmed: the preliminary agenda (six sessions over Days 1–2, closed-door workshops on Day 3), seven organising committee members with short bios, and six speakers.
-- Still to be confirmed: daily times, recommended accommodation, the official theme, further speakers, a photo of Bicheng Yang, sponsors, ticket prices, the registration platform and an official contact email.
-- The agenda is preliminary and shows "Time TBA". Committee members without a photo are shown as initials. To replace them, put the image path in `committee[].photo` in `content.json`, for example `assets/committee/quan-nguyen.jpg`.
+- Still to be confirmed: daily times, recommended accommodation, the official theme, further speakers, sponsors, ticket prices, the registration platform and an official contact email.
+- The agenda is preliminary and shows "Time TBA".
+- The Organising Committee section shows names, roles, institutions and profile links, without photos (removed on 2026-12-15).
 - The Speakers section lists confirmed speakers and fills the remaining places with TBA cards.
 - The 2026 website is an external reference only. This project has no access to that site or its domain.
 - No separate domain has been bought, and the original meeting website has not been switched over.
@@ -114,7 +115,7 @@ This creates `dist/`, the static site. GitHub Actions runs the same command on e
 
 The site went official on 2026-12-14: the preview bar and demo notes are gone, and search engines may list it.
 
-1. Ask every speaker and committee member to confirm that their photo may be used, or to supply one. Check Liang Wu's current title.
+1. Ask every speaker to confirm that their photo may be used, or to supply one. Check Liang Wu's current title.
 2. Add daily times, further speakers, accommodation, sponsors and a contact email as they are confirmed.
 3. Add the registration link, and check registration, prices, deadlines and confirmation emails. Extend the privacy notice at the same time.
 4. Renew `stocgm3.com` at GoDaddy before 2027-12-15. If the address ever changes, update it in `index.html` (canonical link, share image and event data), `robots.txt`, `sitemap.xml`, this README and the custom domain setting under the repository's Pages settings.

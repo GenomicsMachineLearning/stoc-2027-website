@@ -12,7 +12,6 @@
 .menu-toggle{position:relative}.menu-toggle span{position:absolute;left:8px;top:17px;margin:0}.menu-toggle span:last-child{top:24px}.menu-toggle[aria-expanded=true] span:first-child{transform:translateY(3.5px) rotate(45deg)}.menu-toggle[aria-expanded=true] span:last-child{transform:translateY(-3.5px) rotate(-45deg)}
 @media(max-width:600px){.menu-toggle span{left:5px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
-
 /* Agenda placeholders and the reserved registration entry point. */
 .register-section{border-top:1px solid var(--line)}
 .register-layout{display:grid;grid-template-columns:1fr 1fr;gap:90px;align-items:start}
@@ -31,7 +30,6 @@
 .button:disabled{background:#d8dfcf;color:#5b6852;border-color:#cbd5bd;cursor:not-allowed;transform:none}
 @media(max-width:900px){.register-layout{gap:35px}.registration-panel{padding:23px}.registration-details>div{grid-template-columns:95px 1fr;gap:12px}.registration-details dd{font-size:12px}}
 @media(max-width:600px){.register-layout{grid-template-columns:1fr;gap:28px}.register-copy>p{font-size:13px;margin-top:19px}.registration-panel{padding:23px}.registration-panel-heading{font-size:8px;letter-spacing:.8px}.registration-details>div{grid-template-columns:105px 1fr}.registration-details dt{font-size:11px}.registration-details dd{font-size:12px}.registration-panel .button{padding:14px}#registration-action-label{font-size:12px}}
-
 /* User-supplied meeting overview, adapted for the 2027 edition. */
 .meeting-overview-title{font-size:clamp(30px,4.45vw,64px);font-weight:800;letter-spacing:-2.2px;line-height:1.15}
 .meeting-overview-subtitle{display:grid;grid-template-columns:auto 1fr;align-items:stretch;border-top:4px solid var(--green);margin-top:36px;font-family:var(--display);font-size:clamp(19px,2.15vw,31px);font-weight:800;line-height:1.4;letter-spacing:-.7px}
@@ -43,7 +41,6 @@
 .meeting-overview-body p+p{margin-top:30px}
 @media(max-width:900px){.meeting-overview-title{font-size:38px;letter-spacing:-1.3px}.meeting-overview-subtitle{font-size:20px;margin-top:27px;letter-spacing:-.4px}.meeting-overview-subtitle>span:first-child{padding-right:18px}.meeting-overview-subtitle>span:last-child{padding-left:18px}.meeting-overview-body{font-size:16px;margin-top:30px}}
 @media(max-width:600px){.meeting-overview-title{font-size:31px;letter-spacing:-1px}.meeting-overview-subtitle{grid-template-columns:1fr;font-size:20px;border-top-width:3px;margin-top:25px}.meeting-overview-subtitle>span:first-child{padding:17px 0 12px}.meeting-overview-subtitle>span:last-child{border-left:0;border-top:1px solid var(--line);padding:13px 0 0}.meeting-overview-body{text-align:left;font-size:15px;line-height:1.85;margin-top:26px}.meeting-overview-body p+p{margin-top:23px}}
-
 /* Community names the host organisations; speakers remain a separate section. */
 .organisers-placeholder{display:grid;grid-template-columns:280px 1fr;gap:45px;align-items:center;padding:30px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .organiser-logo-placeholder{min-height:145px;background:#eef1e6;border:1px dashed #b5c3a7;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:15px;padding:25px;text-align:center}
@@ -54,7 +51,6 @@
 .organiser-placeholder-copy p{font-size:13px;line-height:1.8;color:var(--muted);max-width:520px}
 @media(max-width:900px){.organisers-placeholder{grid-template-columns:220px 1fr;gap:28px}.organiser-placeholder-copy h3{font-size:22px}.community-section .section-heading{flex-direction:column;align-items:flex-start}}
 @media(max-width:600px){.organisers-placeholder{grid-template-columns:1fr;gap:22px;padding:25px 0}.organiser-logo-placeholder{min-height:135px}.organiser-placeholder-copy h3{font-size:23px}.community-section .section-heading .text-link{margin-top:15px}}
-
 /* Unconfirmed speakers use neutral, non-interactive placeholders. */
 .speaker-placeholder{min-width:0}
 .speaker-placeholder-photo{height:270px;background:#e9eee0;border:1px dashed #b8c6a8;position:relative;display:grid;place-items:center;color:#8b9d7b}
@@ -75,18 +71,8 @@
 .session-tag{font-family:var(--sans);font-size:8px;letter-spacing:1.2px;text-transform:uppercase;font-weight:600;line-height:1;padding:6px 8px 5px;background:var(--lime);color:var(--deep)}
 .session.is-workshop .session-tag{background:var(--green);color:var(--lime)}
 .session.is-social .session-type,.session.is-workshop .session-type{color:#43702e}
-
 .committee-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:44px 23px}
 .member{min-width:0}
-.member-portrait{position:relative;aspect-ratio:4/5;overflow:hidden;background:#e9ece3}
-.member-portrait img{width:100%;height:100%;object-position:center 22%}
-.member-portrait.is-monogram{background-color:var(--green);background-image:radial-gradient(circle,#ffffff1f 1.3px,transparent 1.6px);background-size:15px 15px;background-position:7px 7px}
-.member:nth-child(even) .member-portrait.is-monogram{background-color:#1d4a3b}
-.member-initials{position:absolute;left:20px;bottom:14px;font-family:var(--display);font-weight:800;font-size:clamp(48px,5vw,76px);letter-spacing:-3px;line-height:1;color:var(--lime);transition:transform .4s}
-.member:hover .member-initials{transform:translateY(-6px)}
-.member-index{position:absolute;right:15px;top:15px;font-size:8px;letter-spacing:1.2px;color:#e7eedfb3}
-.member-portrait:not(.is-monogram) .member-index{background:var(--cream);color:var(--green);padding:5px 7px;right:12px;top:12px}
-.member-info{padding-top:18px}
 .member-info h3{font-family:var(--display);font-size:18px;font-weight:700;letter-spacing:-.6px;line-height:1.35;margin-bottom:8px}
 .member-role{font-size:12px;line-height:1.6;color:var(--muted)}
 .member-org{display:inline-block;margin-top:13px;font-size:8px;letter-spacing:1.2px;font-weight:600;text-transform:uppercase;line-height:1.4;padding:6px 8px 5px;border:1px solid #b8c4a7;color:var(--green)}
@@ -103,9 +89,9 @@
 .venue-map{font-size:11px;font-weight:600;color:var(--lime);display:inline-flex;gap:8px;border-bottom:1px solid #dff49a66;padding:3px 0 2px;margin-top:2px}
 .venue-map:hover{border-color:var(--lime)}
 @media(max-width:1100px){.desktop-nav{gap:17px}.committee-grid{gap:36px 17px}.member-info h3{font-size:16px}.member-role{font-size:11px}.committee-summary li{font-size:16px}.committee-summary{padding:22px 18px}}
-@media(max-width:900px){.member-initials{left:14px;bottom:10px;letter-spacing:-2px}.venue-facts>div{grid-template-columns:86px 1fr}}
+@media(max-width:900px){.venue-facts>div{grid-template-columns:86px 1fr}}
 @media(max-width:600px){.hero-location{gap:10px}.day-tab{width:auto;flex:1 1 0;min-width:0;padding:13px 11px}.day-tab>span:first-child{font-size:7px;letter-spacing:.8px}.day-tab strong{font-size:15px}.session-tag{font-size:7px;padding:5px 6px 4px}
-.committee-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 13px}.member-initials{font-size:44px;left:12px;bottom:8px}.member-index{right:10px;top:10px;font-size:7px}.member-info{padding-top:13px}.member-info h3{font-size:15px;letter-spacing:-.4px;margin-bottom:5px}.member-role{font-size:10.5px}.member-org{font-size:7px;margin-top:10px;padding:5px 6px 4px;letter-spacing:.9px}
+.committee-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 13px}.member-info h3{font-size:15px;letter-spacing:-.4px;margin-bottom:5px}.member-role{font-size:10.5px}.member-org{font-size:7px;margin-top:10px;padding:5px 6px 4px;letter-spacing:.9px}
 .committee-summary{padding:18px 15px}.committee-summary-label{font-size:7px;letter-spacing:1px}.committee-summary li{font-size:14px;padding:9px 0}
 .venue-facts{margin:24px 0 28px}.venue-facts>div{grid-template-columns:1fr;gap:6px;padding:13px 0}.venue-facts dt{padding-top:0;font-size:8px}}
 /* Official logo and Brisbane imagery (2026-11-13) */
@@ -138,8 +124,19 @@
 .hero-location{padding:7px 10px 6px}
 .brisbane-gallery figcaption{left:10px;bottom:10px;padding:6px 8px 5px;font-size:7px;letter-spacing:1px}.brisbane-gallery figcaption span{font-size:9px}}
 @media(max-width:360px){.brand-logo{height:38px}.wordmark{gap:8px}}
-/* Committee photos and profile links */
-.member-portrait img{object-fit:cover;object-position:center 20%;filter:saturate(.92)}
+/* Committee: text cards, no photos */
+.committee-grid{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,1fr);gap:23px;align-items:stretch}
+.committee-people{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 23px;align-content:start}
+.committee-summary{min-height:360px}
+@media(max-width:900px){.committee-grid{grid-template-columns:1fr;gap:0}.committee-people{grid-template-columns:repeat(2,minmax(0,1fr))}.committee-summary{min-height:300px;margin-top:8px}}
+.member{display:flex;border-top:1px solid var(--line);padding:22px 0 30px}
+.member-info{display:flex;flex-direction:column;align-items:flex-start;width:100%}
+.member-index{font-size:9px;letter-spacing:1.2px;color:#82917c;margin-bottom:16px}
+.member-info h3{font-size:20px;letter-spacing:-.6px;margin-bottom:8px}
+.member-org{margin-top:auto;padding-top:6px}
+.member-role{margin-bottom:16px;max-width:280px}
+@media(max-width:600px){.committee-grid{grid-template-columns:1fr}.committee-people{gap:0 13px}.member{padding:18px 0 24px}.member-info h3{font-size:16px}.member-index{margin-bottom:12px;font-size:8px}}
+/* Profile links */
 .member-link{display:inline;background-image:linear-gradient(currentColor,currentColor);background-size:0 1px;background-repeat:no-repeat;background-position:0 100%;transition:background-size .25s,color .2s}
 .member-link:hover,.member-link:focus-visible{color:#0b5449;background-size:100% 1px}
 .member-link-tail{white-space:nowrap}

@@ -39,21 +39,19 @@ The organisers supplied the list. Photos come from public pages of the speakers'
 - Liang Wu's title comes from a 2023 BGI interview and may have changed. Check it.
 - Robert Henry is Affiliate Faculty at VinUniversity. The site gives his institution as UQ.
 
-## Committee photos and profile links (updated 2026-12-14)
+## Committee profile links (updated 2026-12-15)
 
-Unless noted otherwise, photos come from members' official institutional pages and are used to introduce the organising committee. Ask each member to confirm the photo or supply one they prefer.
+The Organising Committee section has no photos. They were removed on 2026-12-15, and the files are no longer in the repository (they remain in its history). Each name links to a profile page.
 
-| Member | Photo | Source | Name links to |
-|---|---|---|---|
-| A/Prof Quan Nguyen | `assets/committee/quan-nguyen.jpg` | QIMR Berghofer lab page | https://www.qimrb.edu.au/about/our-people/associate-professor-quan-nguyen |
-| Dr Bicheng Yang | None yet, shown as initials | No official photo found | https://global-mgitech.com/resources/customer-experience-centre/anz-cec/ (MGI ANZ Customer Experience Centre; no personal page found) |
-| Dr Naga Bandari | `assets/committee/naga-bandari.jpg` | NCSTAR team page | https://www.qimrb.edu.au/ncstar/ncstar-our-team |
-| Dr Lipin Loo | `assets/committee/lipin-loo.jpg` (the original is only 180×180, so it looks slightly soft) | University of Sydney profile | https://profiles.sydney.edu.au/lipin.loo |
-| Dr Raymond Yip | `assets/committee/raymond-yip.jpg` | Official headshot, supplied by the organisers on 2026-12-14 | https://findaresearcher.wehi.edu.au/yip.r |
-| Dr Chaoyi Li | `assets/committee/chaoyi-li.jpg` | NCSTAR team page | https://www.qimrb.edu.au/ncstar/ncstar-our-team |
-| Dr Prakrithi Pavithra | `assets/committee/prakrithi-pavithra.jpg` | NCSTAR team page | https://www.qimrb.edu.au/ncstar/ncstar-our-team |
-
-To add a photo, put it in `assets/committee/` and set the member's `photo` path in `content.json`. The build scripts include it automatically.
+| Member | Name links to |
+|---|---|
+| A/Prof Quan Nguyen | https://www.qimrb.edu.au/about/our-people/associate-professor-quan-nguyen |
+| Dr Bicheng Yang | https://global-mgitech.com/resources/customer-experience-centre/anz-cec/ (MGI ANZ Customer Experience Centre; no personal page found) |
+| Dr Naga Bandari | https://www.qimrb.edu.au/ncstar/ncstar-our-team |
+| Dr Lipin Loo | https://profiles.sydney.edu.au/lipin.loo |
+| Dr Raymond Yip | https://findaresearcher.wehi.edu.au/yip.r |
+| Dr Chaoyi Li | https://www.qimrb.edu.au/ncstar/ncstar-our-team |
+| Dr Prakrithi Pavithra | https://www.qimrb.edu.au/ncstar/ncstar-our-team |
 
 ## 2026 reference material
 

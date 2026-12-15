@@ -19,7 +19,7 @@ const modalCopy = {
   travel: {title: 'Brisbane is the beginning.', tag: 'VENUE CONFIRMED', paragraphs: ['STOC General Meeting 2027 takes place from 28 to 30 July 2027 at the RBWH Education Centre in Brisbane, Australia.', 'Recommended accommodation, local transport and invitation-letter information will be published when arrangements are confirmed.'], link: ['View the venue on the map', 'https://www.google.com/maps/search/?api=1&query=RBWH+Education+Centre+Herston+QLD']},
   sponsorship: {title: 'Make space for discovery.', tag: 'PARTNERSHIPS FOR 2027', paragraphs: ['The 2027 sponsorship prospectus, partnership packages and enquiry contact will be published here once confirmed.', 'Sponsors will be listed on this page as they are announced.']},
   contact: {title: 'Stay connected.', tag: 'CONTACT DETAILS TO FOLLOW', paragraphs: ['The 2027 meeting contact will be published here once confirmed.', 'For information about STOC itself, visit the consortium’s official website.'], link: ['Visit the consortium', 'https://sto-consortium.org/']},
-  credits: {title: 'A sense of place and community.', tag: 'IMAGE CREDITS', paragraphs: ['Aerial view of the Brisbane River: jimmy LIANG, via Unsplash (Unsplash License). Royal Brisbane and Women’s Hospital, South Bank riverside promenade and the koala: Kgbo, via Wikimedia Commons, CC BY-SA 4.0. Portrait of Rajeev Varshney: Comms1984, via Wikimedia Commons, CC BY-SA 4.0. Other portraits were supplied or come from institutional and professional profile pages. Photographs are cropped and resized.', 'The STOC logo belongs to the Spatiotemporal Omics Consortium. Fonts: Manrope and DM Sans, distributed under the SIL Open Font License.'], links: [['Aerial river photograph', 'https://unsplash.com/photos/i_nhFN0OhlQ'], ['Riverside promenade photograph', 'https://commons.wikimedia.org/wiki/File:Promenade_along_the_river,_South_Bank_Parklands_,_Brisbane,_2020.jpg'], ['Hospital photograph', 'https://commons.wikimedia.org/wiki/File:Royal_Brisbane_and_Women%27s_Hospital_Main_Entrance,_2023.jpg'], ['Rajeev Varshney portrait', 'https://commons.wikimedia.org/wiki/File:Rajeev_K_Varshney_Feb_2021.jpg'], ['Koala photograph', 'https://commons.wikimedia.org/wiki/File:Koalas_at_Lone_Pine_Koala_Sanctuary,_January_2020,_01.jpg'], ['CC BY-SA 4.0 licence', 'https://creativecommons.org/licenses/by-sa/4.0/'], ['2026 meeting source', 'https://www.stocgeneralmeeting.com/']]},
+  credits: {title: 'A sense of place and community.', tag: 'IMAGE CREDITS', paragraphs: ['Aerial view of the Brisbane River: jimmy LIANG, via Unsplash (Unsplash License). Royal Brisbane and Women’s Hospital, South Bank riverside promenade and the koala: Kgbo, via Wikimedia Commons, CC BY-SA 4.0. Portrait of Rajeev Varshney: Comms1984, via Wikimedia Commons, CC BY-SA 4.0. Other speaker portraits come from institutional and professional profile pages. Photographs are cropped and resized.', 'The STOC logo belongs to the Spatiotemporal Omics Consortium. Fonts: Manrope and DM Sans, distributed under the SIL Open Font License.'], links: [['Aerial river photograph', 'https://unsplash.com/photos/i_nhFN0OhlQ'], ['Riverside promenade photograph', 'https://commons.wikimedia.org/wiki/File:Promenade_along_the_river,_South_Bank_Parklands_,_Brisbane,_2020.jpg'], ['Hospital photograph', 'https://commons.wikimedia.org/wiki/File:Royal_Brisbane_and_Women%27s_Hospital_Main_Entrance,_2023.jpg'], ['Rajeev Varshney portrait', 'https://commons.wikimedia.org/wiki/File:Rajeev_K_Varshney_Feb_2021.jpg'], ['Koala photograph', 'https://commons.wikimedia.org/wiki/File:Koalas_at_Lone_Pine_Koala_Sanctuary,_January_2020,_01.jpg'], ['CC BY-SA 4.0 licence', 'https://creativecommons.org/licenses/by-sa/4.0/'], ['2026 meeting source', 'https://www.stocgeneralmeeting.com/']]},
   privacy: {title: 'Your visit, kept simple.', tag: 'PRIVACY', paragraphs: ['This website has no registration forms, payment collection or analytics scripts. It sets no application cookies and does not use browser storage.', 'The hosting service may process ordinary request information to deliver the website. External links take you to third-party websites with their own policies. A full meeting privacy notice will be added when registration services are confirmed.']}
 };
 
@@ -173,34 +173,19 @@ function renderSpeakers() {
   }
 }
 
-function initials(name) {
-  return name.replace(/^(A\/Prof|Prof|Dr)\.?\s+/i, '').split(/\s+/).map(part => part[0]).join('').slice(0, 2).toUpperCase();
-}
-
 function renderCommittee() {
   const grid = $('#committee-grid');
   const members = content.committee || [];
+  const people = element('div', 'committee-people');
+  grid.append(people);
   members.forEach((member, index) => {
     const card = element('article', 'member');
-    const portrait = element('div', 'member-portrait');
-    if (member.photo) {
-      const img = element('img');
-      img.src = member.photo;
-      img.alt = `Portrait of ${member.name}`;
-      img.loading = 'lazy';
-      portrait.append(img);
-    } else {
-      portrait.classList.add('is-monogram');
-      portrait.setAttribute('aria-hidden', 'true');
-      portrait.append(element('span', 'member-initials', initials(member.name)));
-    }
-    portrait.append(element('span', 'member-index', String(index + 1).padStart(2, '0')));
     const info = element('div', 'member-info');
     const heading = element('h3');
     heading.append(profileLink(member));
-    info.append(heading, element('p', 'member-role', member.role), element('span', 'member-org', member.organisation));
-    card.append(portrait, info);
-    grid.append(card);
+    info.append(element('span', 'member-index', String(index + 1).padStart(2, '0')), heading, element('p', 'member-role', member.role), element('span', 'member-org', member.organisation));
+    card.append(info);
+    people.append(card);
   });
   const organisations = [...new Set(members.map(member => member.organisation))];
   if (!organisations.length) return;

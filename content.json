@@ -147,50 +147,43 @@
       "name": "A/Prof Quan Nguyen",
       "role": "NHMRC Investigator, Group Head (GML) and Director of NCSTAR",
       "organisation": "QIMR Berghofer",
-      "url": "https://www.qimrb.edu.au/about/our-people/associate-professor-quan-nguyen",
-      "photo": "assets/committee/quan-nguyen.jpg"
+      "url": "https://www.qimrb.edu.au/about/our-people/associate-professor-quan-nguyen"
     },
     {
       "name": "Dr Bicheng Yang",
       "role": "Director, MGI Australia and New Zealand",
       "organisation": "MGI",
-      "url": "https://global-mgitech.com/resources/customer-experience-centre/anz-cec/",
-      "photo": null
+      "url": "https://global-mgitech.com/resources/customer-experience-centre/anz-cec/"
     },
     {
       "name": "Dr Naga Bandari",
       "role": "Centre Manager, NCSTAR",
       "organisation": "QIMR Berghofer",
-      "url": "https://www.qimrb.edu.au/ncstar/ncstar-our-team",
-      "photo": "assets/committee/naga-bandari.jpg"
+      "url": "https://www.qimrb.edu.au/ncstar/ncstar-our-team"
     },
     {
       "name": "Dr Lipin Loo",
       "role": "Group Leader, Charles Perkins Centre",
       "organisation": "The University of Sydney",
-      "url": "https://profiles.sydney.edu.au/lipin.loo",
-      "photo": "assets/committee/lipin-loo.jpg"
+      "url": "https://profiles.sydney.edu.au/lipin.loo"
     },
     {
       "name": "Dr Raymond Yip",
       "role": "Senior Research Officer",
       "organisation": "WEHI",
-      "url": "https://findaresearcher.wehi.edu.au/yip.r",
-      "photo": "assets/committee/raymond-yip.jpg"
+      "url": "https://findaresearcher.wehi.edu.au/yip.r"
     },
     {
       "name": "Dr Chaoyi Li",
       "role": "Machine Learning Researcher, NCSTAR",
       "organisation": "QIMR Berghofer",
-      "url": "https://www.qimrb.edu.au/ncstar/ncstar-our-team",
-      "photo": "assets/committee/chaoyi-li.jpg"
+      "url": "https://www.qimrb.edu.au/ncstar/ncstar-our-team"
     },
     {
       "name": "Dr Prakrithi Pavithra",
       "role": "Spatial Bioinformatician",
       "organisation": "QIMR Berghofer",
-      "url": "https://www.qimrb.edu.au/ncstar/ncstar-our-team",
-      "photo": "assets/committee/prakrithi-pavithra.jpg"
+      "url": "https://www.qimrb.edu.au/ncstar/ncstar-our-team"
     }
   ],
   "registration": {
