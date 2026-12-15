@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://genomicsmachinelearning.github.io/stoc-2027-website/sitemap.xml
+Sitemap: https://stocgm3.com/sitemap.xml

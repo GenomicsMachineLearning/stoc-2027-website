@@ -2,7 +2,7 @@
 
 Website for the STOC General Meeting 2027 (28–30 July 2027, RBWH Education Centre, Brisbane). Plain HTML, CSS and JavaScript, no dependencies.
 
-- Live site: https://genomicsmachinelearning.github.io/stoc-2027-website/
+- Live site: https://stocgm3.com/
 - Most content (agenda, speakers, committee, registration link) is in `content.json`.
 - Run locally with `npm run dev`. Every push to `main` builds and deploys the site through GitHub Actions.
 - Photo credits and licences: `docs/asset-sources.md`. Photos are not covered by a blanket licence for reuse.
@@ -21,7 +21,7 @@ The structure draws on the 2026 meeting website, https://www.stocgeneralmeeting.
 
 ## Hosting
 
-The site is hosted on GitHub Pages: https://genomicsmachinelearning.github.io/stoc-2027-website/
+The site is at https://stocgm3.com/, hosted on GitHub Pages. The domain is registered with GoDaddy (DNS at GoDaddy) and was bought on 2026-12-15; it expires on 2027-12-15 unless renewed. `www.stocgm3.com` and the old address, https://genomicsmachinelearning.github.io/stoc-2027-website/, redirect to it.
 
 After a push to `main`, `.github/workflows/pages.yml` builds and deploys the site, usually within a minute or two. The site is public and open to search engines. Every push is therefore a public release.
 
@@ -117,5 +117,5 @@ The site went official on 2026-12-14: the preview bar and demo notes are gone, a
 1. Ask every speaker and committee member to confirm that their photo may be used, or to supply one. Check Liang Wu's current title.
 2. Add daily times, further speakers, accommodation, sponsors and a contact email as they are confirmed.
 3. Add the registration link, and check registration, prices, deadlines and confirmation emails. Extend the privacy notice at the same time.
-4. If a custom domain is added, update the site address in `index.html` (canonical link, share image and event data), `robots.txt`, `sitemap.xml` and this README.
+4. Renew `stocgm3.com` at GoDaddy before 2027-12-15. If the address ever changes, update it in `index.html` (canonical link, share image and event data), `robots.txt`, `sitemap.xml`, this README and the custom domain setting under the repository's Pages settings.
 5. When dates or venue change, also update the event data in the head of `index.html` and the share image, `assets/share-card.jpg`.

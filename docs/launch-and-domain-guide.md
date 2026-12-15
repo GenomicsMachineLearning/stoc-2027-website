@@ -4,7 +4,7 @@ Written 2026-10-27, updated 2026-12-14. The organisers cannot manage the existin
 
 ## Current status
 
-The site is hosted on GitHub Pages at https://genomicsmachinelearning.github.io/stoc-2027-website/ and deploys automatically from `main`. It became the official website on 2026-12-14: the preview notes and search-indexing limits were removed. GitHub Pages also supports custom domains, so a new domain can be connected without changing host: https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site
+The site is at https://stocgm3.com/, hosted on GitHub Pages, and deploys automatically from `main`. It became the official website on 2026-12-14: the preview notes and search-indexing limits were removed. The domain `stocgm3.com` was registered with GoDaddy on 2026-12-15 and connected to GitHub Pages: A and AAAA records for the root domain point to GitHub, and `www` is a CNAME to `genomicsmachinelearning.github.io`. Guide: https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site
 
 The steps below describe the original plan, which uses Cloudflare Pages. It remains an alternative.
 
